@@ -281,39 +281,109 @@ function buildMathQuestions(week: number, seed: number): Question[] {
   const qs: Question[] = [];
   const s = (offset: number) => Math.abs((seed * 31 + offset * 97 + week * 13) % 997);
 
-  if (week <= 6) {
-      const a = (s(1) % 4) + 1;
-      const b = (s(2) % 4) + 1;
-      const bigger = Math.max(a, b);
-      qs.push({
-        id: `gen_g1_m_cmp_${week}`,
-        grade: 1,
-        subject: 'math',
-        season,
-        weekRange: [1, 6],
-        kind: 'choice',
-        prompt: `Số nào lớn hơn giữa ${a} và ${b}?`,
-        subtext: a === b ? 'Chọn đáp án đúng nhất' : 'Quan sát dãy số 0 → 10',
-        options: a === b ? ['Hai số bằng nhau', `${a} lớn hơn`, `${b} lớn hơn`] : [`${a}`, `${b}`, 'Bằng nhau'],
-        answer: a === b ? 'Hai số bằng nhau' : `${bigger}`,
-        hint: 'Số đứng sau trên dãy số 0, 1, 2, 3... luôn lớn hơn số đứng trước.',
-        explanation: a === b ? `${a} = ${b}.` : `Trong hai số ${a} và ${b}, số lớn hơn là ${bigger}.`,
-      });
-      const x = (s(3) % 4) + 1;
-      const y = (s(4) % 4) + 1;
-      qs.push({
-        id: `gen_g1_m_sum_${week}`,
-        grade: 1,
-        subject: 'math',
-        season,
-        weekRange: [1, 6],
-        kind: 'number_pad',
-        prompt: `${x} + ${y} = ?`,
-        visualCount: { a: x, b: y, operator: '+', label: 'Đếm tổng số chấm tròn' },
-        numericAnswer: x + y,
-        hint: `Bé đếm thêm ${y} bước từ ${x} nhé!`,
-        explanation: `${x} + ${y} = ${x + y}.`,
-      });
+  if (week <= 4) {
+    const limit = week === 1 ? 5 : 10;
+    const safeA = week === 1 ? (s(1) % 5) + 1 : (s(1) % 10) + 1;
+    const safeB = week === 1 ? (s(2) % 5) + 1 : (s(2) % 10) + 1;
+    const safeBigger = Math.max(safeA, safeB);
+    qs.push({
+      id: `gen_g1_m_cmp_${week}`,
+      grade: 1,
+      subject: 'math',
+      season,
+      weekRange: [1, 4],
+      kind: 'choice',
+      prompt: `Số nào lớn hơn giữa ${safeA} và ${safeB}?`,
+      subtext: safeA === safeB ? 'Chọn đáp án đúng nhất' : `Quan sát dãy số 0 → ${limit}`,
+      options:
+        safeA === safeB
+          ? ['Hai số bằng nhau', `${safeA} lớn hơn`, `${safeB} lớn hơn`]
+          : [`${safeA}`, `${safeB}`, 'Bằng nhau'],
+      answer: safeA === safeB ? 'Hai số bằng nhau' : `${safeBigger}`,
+      hint: 'Số đứng sau trên dãy số 0, 1, 2, 3... luôn lớn hơn số đứng trước.',
+      explanation:
+        safeA === safeB
+          ? `${safeA} = ${safeB}.`
+          : `Trong hai số ${safeA} và ${safeB}, số lớn hơn là ${safeBigger}.`,
+    });
+    const countVal = week === 1 ? (s(3) % 4) + 2 : (s(3) % 5) + 5;
+    qs.push({
+      id: `gen_g1_m_cnt_${week}`,
+      grade: 1,
+      subject: 'math',
+      season,
+      weekRange: [1, 4],
+      kind: 'number_pad',
+      prompt: 'Đếm và nhập số chấm tròn:',
+      visualCount: { a: countVal, label: 'Đếm từ trái sang phải' },
+      numericAnswer: countVal,
+      hint: `Bé chỉ tay đếm từng chấm một nhé!`,
+      explanation: `Có tất cả ${countVal} chấm tròn.`,
+    });
+  } else if (week <= 8) {
+    const total = (s(3) % 4) + 5;
+    const part = (s(4) % (total - 2)) + 1;
+    qs.push({
+      id: `gen_g1_m_split_${week}`,
+      grade: 1,
+      subject: 'math',
+      season,
+      weekRange: [5, 8],
+      kind: 'number_pad',
+      prompt: `${total} gồm ${part} và mấy?`,
+      subtext: 'Tách - gộp số (mấy và mấy)',
+      visualCount: { a: total, b: part, operator: '-', label: `Tách ${total} thành ${part} và mấy?` },
+      numericAnswer: total - part,
+      hint: `Đếm xem còn lại mấy chấm tròn nhé!`,
+      explanation: `${total} gồm ${part} và ${total - part}.`,
+    });
+    const a = (s(1) % 7) + 2;
+    const b = (s(2) % 7) + 2;
+    qs.push({
+      id: `gen_g1_m_cmp_${week}`,
+      grade: 1,
+      subject: 'math',
+      season,
+      weekRange: [5, 8],
+      kind: 'choice',
+      prompt: `Điền dấu thích hợp: ${a} ... ${b}`,
+      options: ['<', '>', '='],
+      answer: a < b ? '<' : a > b ? '>' : '=',
+      hint: 'Đầu nhọn luôn quay về phía số bé hơn.',
+      explanation: a < b ? `${a} < ${b}.` : a > b ? `${a} > ${b}.` : `${a} = ${b}.`,
+    });
+  } else if (week <= 10) {
+    const a = (s(5) % 4) + 2;
+    const b = (s(6) % (10 - a)) + 1;
+    qs.push({
+      id: `gen_g1_m_add10_${week}`,
+      grade: 1,
+      subject: 'math',
+      season,
+      weekRange: [9, 10],
+      kind: 'number_pad',
+      prompt: `${a} + ${b} = ?`,
+      visualCount: { a, b, operator: '+', label: 'Gộp hai nhóm chấm tròn' },
+      numericAnswer: a + b,
+      hint: `Giữ ${a} trong đầu, đếm thêm ${b} bước nữa nhé.`,
+      explanation: `${a} + ${b} = ${a + b}.`,
+    });
+    qs.push({
+      id: `gen_g1_m_story_${week}`,
+      grade: 1,
+      subject: 'math',
+      season,
+      weekRange: [9, 35],
+      kind: 'choice',
+      prompt: 'Bé có 4 chiếc bút màu, mẹ cho thêm 3 chiếc. Bé có tất cả mấy chiếc?',
+      speakText: 'Bé có 4 chiếc bút màu, mẹ cho thêm 3 chiếc. Bé có tất cả mấy chiếc?',
+      speakLang: 'vi-VN',
+      visualCount: { a: 4, b: 3, operator: '+', label: '4 bút + 3 bút' },
+      options: ['7 chiếc', '6 chiếc', '8 chiếc', '5 chiếc'],
+      answer: '7 chiếc',
+      hint: 'Lấy 4 cộng thêm 3 nhé!',
+      explanation: '4 + 3 = 7 (chiếc bút màu).',
+    });
   } else if (week <= 18) {
     const a = (s(5) % 5) + 3;
     const b = (s(6) % (10 - a)) + 1;
@@ -322,10 +392,10 @@ function buildMathQuestions(week: number, seed: number): Question[] {
       grade: 1,
       subject: 'math',
       season,
-      weekRange: [7, 18],
+      weekRange: [11, 18],
       kind: 'number_pad',
       prompt: `${a} + ${b} = ?`,
-      visualCount: { a, b, operator: '+', label: 'Gộp hai nhóm quả' },
+      visualCount: { a, b, operator: '+', label: 'Gộp hai nhóm chấm tròn' },
       numericAnswer: a + b,
       hint: `Giữ ${a} trong đầu, giơ thêm ${b} ngón tay và đếm tiếp nhé.`,
       explanation: `${a} + ${b} = ${a + b}.`,
@@ -337,7 +407,7 @@ function buildMathQuestions(week: number, seed: number): Question[] {
       grade: 1,
       subject: 'math',
       season,
-      weekRange: [7, 18],
+      weekRange: [11, 18],
       kind: 'choice',
       prompt: `${c} - ${d} = ?`,
       visualCount: { a: c, b: d, operator: '-', label: `Bớt đi ${d}` },
@@ -347,6 +417,38 @@ function buildMathQuestions(week: number, seed: number): Question[] {
       answer: `${c - d}`,
       hint: `Từ ${c} đếm lùi ${d} bước nhé!`,
       explanation: `${c} - ${d} = ${c - d}.`,
+    });
+  } else if (week <= 24) {
+    const tens = (s(9) % 7) + 2;
+    const ones = s(10) % 9;
+    const num = tens * 10 + ones;
+    qs.push({
+      id: `gen_g1_m_place_${week}`,
+      grade: 1,
+      subject: 'math',
+      season,
+      weekRange: [19, 24],
+      kind: 'number_pad',
+      prompt: `Số gồm ${tens} chục và ${ones} đơn vị là số mấy?`,
+      subtext: 'Các số đến 100',
+      numericAnswer: num,
+      hint: `Viết chữ số hàng chục (${tens}) trước, hàng đơn vị (${ones}) sau.`,
+      explanation: `${tens} chục và ${ones} đơn vị là số ${num}.`,
+    });
+    const x = (s(1) % 60) + 15;
+    const y = (s(2) % 60) + 15;
+    qs.push({
+      id: `gen_g1_m_cmp100_${week}`,
+      grade: 1,
+      subject: 'math',
+      season,
+      weekRange: [19, 24],
+      kind: 'choice',
+      prompt: `Điền dấu thích hợp: ${x} ... ${y}`,
+      options: ['<', '>', '='],
+      answer: x < y ? '<' : x > y ? '>' : '=',
+      hint: 'So sánh hàng chục trước, bằng nhau mới so sánh hàng đơn vị.',
+      explanation: x < y ? `${x} < ${y}.` : x > y ? `${x} > ${y}.` : `${x} = ${y}.`,
     });
   } else {
     const a = (s(9) % 30) + 12;
@@ -358,7 +460,7 @@ function buildMathQuestions(week: number, seed: number): Question[] {
       grade: 1,
       subject: 'math',
       season,
-      weekRange: [19, 35],
+      weekRange: [25, 35],
       kind: 'number_pad',
       prompt: `${safeA} + ${safeB} = ?`,
       subtext: 'Cộng đơn vị với đơn vị, chục với chục',
@@ -371,7 +473,7 @@ function buildMathQuestions(week: number, seed: number): Question[] {
       grade: 1,
       subject: 'math',
       season,
-      weekRange: [19, 35],
+      weekRange: [25, 35],
       kind: 'match_pairs',
       prompt: 'Nối phép tính với kết quả đúng:',
       pairs: [
@@ -384,23 +486,6 @@ function buildMathQuestions(week: number, seed: number): Question[] {
       explanation: '10+5=15 · 20+7=27 · 18-4=14 · 30-10=20.',
     });
   }
-
-  qs.push({
-    id: `gen_g1_m_story_${week}`,
-    grade: 1,
-    subject: 'math',
-    season,
-    weekRange: [1, 35],
-    kind: 'choice',
-    prompt: 'Bé có 4 chiếc bút màu, mẹ cho thêm 3 chiếc. Bé có tất cả mấy chiếc?',
-    speakText: 'Bé có 4 chiếc bút màu, mẹ cho thêm 3 chiếc. Bé có tất cả mấy chiếc?',
-    speakLang: 'vi-VN',
-    visualCount: { a: 4, b: 3, operator: '+', label: '4 bút + 3 bút' },
-    options: ['7 chiếc', '6 chiếc', '8 chiếc', '5 chiếc'],
-    answer: '7 chiếc',
-    hint: 'Lấy 4 cộng thêm 3 nhé!',
-    explanation: '4 + 3 = 7 (chiếc bút màu).',
-  });
 
   return qs;
 }

@@ -1,8 +1,17 @@
 let audioCtx: AudioContext | null = null;
 let muted = false;
+const muteListeners = new Set<(val: boolean) => void>();
+
+export function onMuteChange(listener: (val: boolean) => void): () => void {
+  muteListeners.add(listener);
+  return () => {
+    muteListeners.delete(listener);
+  };
+}
 
 export function setMuted(val: boolean) {
   muted = val;
+  muteListeners.forEach((fn) => fn(val));
 }
 
 export function isMuted(): boolean {

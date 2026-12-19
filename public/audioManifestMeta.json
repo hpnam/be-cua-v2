@@ -8,14 +8,14 @@
       "category": "greeting",
       "lang": "vi-VN",
       "text": "Chào Bé Cua! Mình đang ở Vòng 6. Bé bấm nút Chơi Vòng 6 nha!",
-      "file": ""
+      "file": "greeting/greeting_default_w6.mp3"
     },
     {
       "id": "greeting_be_cua_w1",
       "category": "greeting",
       "lang": "vi-VN",
       "text": "Chào Bé Cua! Mình đang ở Vòng 1. Bé bấm nút Chơi Vòng 1 nha!",
-      "file": ""
+      "file": "greeting/greeting_be_cua_w1.mp3"
     },
     {
       "id": "jump_back_w1",
@@ -29,7 +29,7 @@
       "category": "greeting",
       "lang": "vi-VN",
       "text": "Chào Bé Cua! Mình đang ở Vòng 2. Bé bấm nút Chơi Vòng 2 nha!",
-      "file": ""
+      "file": "greeting/greeting_be_cua_w2.mp3"
     },
     {
       "id": "jump_back_w2",
@@ -71,7 +71,7 @@
       "category": "greeting",
       "lang": "vi-VN",
       "text": "Chào Bé Cua! Mình đang ở Vòng 4. Bé bấm nút Chơi Vòng 4 nha!",
-      "file": ""
+      "file": "greeting/greeting_be_cua_w4.mp3"
     },
     {
       "id": "jump_back_w4",
@@ -92,7 +92,7 @@
       "category": "greeting",
       "lang": "vi-VN",
       "text": "Chào Bé Cua! Mình đang ở Vòng 5. Bé bấm nút Chơi Vòng 5 nha!",
-      "file": ""
+      "file": "greeting/greeting_be_cua_w5.mp3"
     },
     {
       "id": "jump_back_w5",
@@ -781,34 +781,6 @@
       "file": ""
     },
     {
-      "id": "be_cua_hint_1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Bình tĩnh nha Cua, mình cùng mở vỏ sò gợi ý nhé:",
-      "file": ""
-    },
-    {
-      "id": "be_cua_hint_be_cua_1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Bình tĩnh nha Bé Cua, mình cùng mở vỏ sò gợi ý nhé:",
-      "file": ""
-    },
-    {
-      "id": "be_cua_hint_2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Không sao đâu Cua, thử nhìn mẹo nhỏ của Cua Nhỏ nè:",
-      "file": ""
-    },
-    {
-      "id": "be_cua_hint_be_cua_2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Không sao đâu Bé Cua, thử nhìn mẹo nhỏ của Cua Nhỏ nè:",
-      "file": ""
-    },
-    {
       "id": "soc_nau_cheer_1",
       "category": "cheer",
       "lang": "vi-VN",
@@ -848,27 +820,6 @@
       "category": "cheer",
       "lang": "vi-VN",
       "text": "Xuất sắc! Bé Cua tinh mắt chẳng thua gì kính tròn của Sóc đâu!",
-      "file": ""
-    },
-    {
-      "id": "soc_nau_hint_1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Mình thử đọc chậm lại cùng Sóc nhé!",
-      "file": ""
-    },
-    {
-      "id": "soc_nau_hint_2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Không sao đâu Cua, thử nhìn gợi ý này xem sao:",
-      "file": ""
-    },
-    {
-      "id": "soc_nau_hint_be_cua_2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Không sao đâu Bé Cua, thử nhìn gợi ý này xem sao:",
       "file": ""
     },
     {
@@ -914,27 +865,6 @@
       "file": ""
     },
     {
-      "id": "tho_trang_hint_1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Đừng vội nhé Cua, Thỏ có một mẹo nhỏ cho bé nè:",
-      "file": ""
-    },
-    {
-      "id": "tho_trang_hint_be_cua_1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Đừng vội nhé Bé Cua, Thỏ có một mẹo nhỏ cho bé nè:",
-      "file": ""
-    },
-    {
-      "id": "tho_trang_hint_2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Mình cùng nghe lại hoặc đọc kỹ từng chữ nha!",
-      "file": ""
-    },
-    {
       "id": "sao_dao_cheer_1",
       "category": "cheer",
       "lang": "vi-VN",
@@ -977,34 +907,6 @@
       "file": ""
     },
     {
-      "id": "sao_dao_hint_1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Bấm nút Nghe đọc thử xem vần nào êm tai nhất nhé Cua:",
-      "file": ""
-    },
-    {
-      "id": "sao_dao_hint_be_cua_1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Bấm nút Nghe đọc thử xem vần nào êm tai nhất nhé Bé Cua:",
-      "file": ""
-    },
-    {
-      "id": "sao_dao_hint_2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Sáo Đào thì thầm gợi ý nhỏ cho Cua đây:",
-      "file": ""
-    },
-    {
-      "id": "sao_dao_hint_be_cua_2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Sáo Đào thì thầm gợi ý nhỏ cho Bé Cua đây:",
-      "file": ""
-    },
-    {
       "id": "rua_nho_cheer_1",
       "category": "cheer",
       "lang": "vi-VN",
@@ -1044,27 +946,6 @@
       "category": "cheer",
       "lang": "vi-VN",
       "text": "Rùa Nhỏ cất thêm một trang sách đẹp cho Bé Cua nhé!",
-      "file": ""
-    },
-    {
-      "id": "rua_nho_hint_1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Thư giãn và nghĩ từ từ thôi Cua, mình xem gợi ý nha:",
-      "file": ""
-    },
-    {
-      "id": "rua_nho_hint_be_cua_1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Thư giãn và nghĩ từ từ thôi Bé Cua, mình xem gợi ý nha:",
-      "file": ""
-    },
-    {
-      "id": "rua_nho_hint_2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Không cần vội đâu, cùng Rùa đếm lại từng bước nhé:",
       "file": ""
     },
     {
@@ -1278,21 +1159,3409 @@
       "file": ""
     },
     {
-      "id": "q_g1_vn_1_prompt",
+      "id": "q_k1_w01_vn1_prompt",
       "category": "question",
       "lang": "vi-VN",
       "text": "Tiếng nào có âm đầu là \"b\"?. Bé chọn đáp án đúng nha!",
       "file": ""
     },
     {
-      "id": "q_g1_vn_1_sample",
+      "id": "q_k1_w01_vn1_sample",
       "category": "speak_sample",
       "lang": "vi-VN",
       "text": "Tiếng nào có âm đầu là b?",
       "file": ""
     },
     {
-      "id": "q_g1_vn_1_hint",
+      "id": "hint_k1_w01_vn1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Âm \"b\" gồm nét thẳng dài và nét cong tròn bên phải.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w01_vn2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Chọn tiếng có dấu huyền (`):. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w01_vn2_sample",
+      "category": "speak_sample",
+      "lang": "vi-VN",
+      "text": "Chọn tiếng có dấu huyền",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w01_vn2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Dấu huyền xiên xuống bên phải giống như sườn đồi.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w01_m1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Có mấy chấm tròn màu xanh?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w01_m1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Bé chỉ tay đếm từng chấm từ trái sang phải: 1, 2, 3, 4.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w01_m2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Đếm và nhập số chấm tròn:. Bé nhập đáp án nhé!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w01_m2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Bàn tay có đúng 5 ngón tay nhé!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w01_en1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Trong sân trường, \"ball\" nghĩa là gì?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w01_en1_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "ball",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w01_en1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Đồ chơi tròn dùng để đá và ném ở sân trường.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w01_en2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Từ \"bike\" (Unit 1) nghĩa là gì?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w01_en2_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "bike",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w01_en2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Phương tiện có 2 bánh bé tự đạp để đi chơi.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w02_vn1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Chọn tiếng có âm \"ơ\":. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w02_vn1_sample",
+      "category": "speak_sample",
+      "lang": "vi-VN",
+      "text": "Chọn tiếng có âm ơ",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w02_vn1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Âm \"ơ\" là chữ o có thêm chiếc móc nhỏ bên phải.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w02_vn2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Tiếng \"cọ\" mang dấu thanh nào?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w02_vn2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Nhìn dấu chấm nhỏ ở ngay bên dưới chữ \"o\".",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w02_m1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Số liền sau số 7 là số mấy?. Bé nhập đáp án nhé!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w02_m1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Đếm tiếp sau số 7: 6, 7, ...",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w02_m2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Nối số với cách đọc đúng:. Bé nối các cặp đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w02_m2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Đếm nhẩm từ 6 đến 10 để nối thật chắc nhé!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w02_en1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Từ nào bắt đầu bằng chữ \"B\"?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w02_en1_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "book",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w02_en1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Unit 1 học về các từ: ball, bike, book.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w02_en2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Nối từ vựng Unit 1 với nghĩa đúng:. Bé nối các cặp đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w02_en2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Các từ và lời chào đều bắt đầu bằng chữ B!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w03_vn1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Chọn tiếng chứa âm \"đ\":. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w03_vn1_sample",
+      "category": "speak_sample",
+      "lang": "vi-VN",
+      "text": "Chọn tiếng chứa âm đ",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w03_vn1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Chữ \"đ\" có thêm một gạch ngang ở thân.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w03_vn2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Ghép tiếng thành từ \"đi đò\":. Bé xếp các thẻ chữ theo đúng thứ tự nha!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w03_vn2_sample",
+      "category": "speak_sample",
+      "lang": "vi-VN",
+      "text": "đi đò",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w03_vn2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Bắt đầu bằng tiếng \"đi\" nhé!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w03_m1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Nhóm nào có NHIỀU chấm hơn?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w03_m1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "So sánh 5 với 3 trên dãy số.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w03_m2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Có 3 chấm xanh và 3 chấm vàng. Hai nhóm thế nào?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w03_m2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Hai nhóm cùng có đúng 3 chấm tròn.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w03_en1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Ở phòng ăn, \"cake\" nghĩa là gì?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w03_en1_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "cake",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w03_en1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Món ngọt rất ngon trong tiệc sinh nhật!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w03_en2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Nối từ Unit 2 với nghĩa đúng:. Bé nối các cặp đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w03_en2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Tất cả đều bắt đầu bằng âm /c/!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w04_vn1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Điền âm đúng: \"...ế gỗ\". Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w04_vn1_sample",
+      "category": "speak_sample",
+      "lang": "vi-VN",
+      "text": "Chọn g hay gh cho từ ghế gỗ",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w04_vn1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Trước e, ê, i ta viết \"gh\" nhé!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w04_vn2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Điền âm đúng: \"...à con\". Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w04_vn2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Trước a, o, ô, ơ, u, ư ta dùng \"g\" đơn.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w04_m1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Điền dấu thích hợp: 6 ... 9. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w04_m1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Đầu nhọn luôn quay về phía số bé hơn.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w04_m2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Số nào lớn nhất trong các số: 4, 8, 2, 6?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w04_m2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Tìm số đứng xa nhất về bên phải trên tia số.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w04_en1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "\"cup\" là đồ vật nào?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w04_en1_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "cup",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w04_en1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Dùng để đựng nước hoặc sữa uống mỗi ngày.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w04_en2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "\"car\" trong Unit 2 là gì?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w04_en2_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "car",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w04_en2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Chiếc xe có 4 bánh chạy trên đường.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w05_vn1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Tiếng nào có âm đầu là \"th\"?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w05_vn1_sample",
+      "category": "speak_sample",
+      "lang": "vi-VN",
+      "text": "Tiếng nào có âm đầu là th?",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w05_vn1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Đọc tên bạn nhỏ có đôi tai dài đáng yêu nhé!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w05_vn2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Tiếng nào chứa vần \"ưa\"?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w05_vn2_sample",
+      "category": "speak_sample",
+      "lang": "vi-VN",
+      "text": "Tiếng nào chứa vần ưa?",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w05_vn2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Tìm hai chữ \"ư\" và \"a\" đứng cạnh nhau.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w05_m1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "5 gồm 3 và mấy?. Bé nhập đáp án nhé!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w05_m1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Giơ 5 ngón tay, gập 3 ngón xuống xem còn mấy ngón!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w05_m2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "4 và 2 được mấy?. Bé nhập đáp án nhé!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w05_m2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Đếm thêm 2 bước từ 4: 5, 6.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w05_en1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Ở khu chợ (Unit 3), \"apple\" là quả gì?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w05_en1_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "apple",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w05_en1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Quả tròn màu đỏ hoặc xanh, giòn và ngọt.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w05_en2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "\"bag\" nghĩa là đồ vật nào?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w05_en2_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "bag",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w05_en2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Bé đựng sách vở bên trong khi đến trường.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w06_vn1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Từ nào viết đúng chính tả?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w06_vn1_sample",
+      "category": "speak_sample",
+      "lang": "vi-VN",
+      "text": "Chọn từ viết đúng: quả khế",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w06_vn1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Chữ \"q\" luôn đi cùng chữ \"u\" tạo thành âm \"qu\".",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w06_vn2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Ghép thành từ \"y tá\":. Bé xếp các thẻ chữ theo đúng thứ tự nha!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w06_vn2_sample",
+      "category": "speak_sample",
+      "lang": "vi-VN",
+      "text": "y tá",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w06_vn2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Tiếng \"y\" đứng trước nhé!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w06_m1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Sắp xếp các số 2, 8, 5, 10 từ BÉ đến LỚN:. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w06_m1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Số bé nhất là 2, số lớn nhất là 10.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w06_m2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "7 gồm 4 và mấy?. Bé nhập đáp án nhé!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w06_m2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Đếm số chấm tròn còn lại nhé!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w06_en1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Nối từ vựng Unit 3 với nghĩa đúng:. Bé nối các cặp đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w06_en1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Đều có âm /æ/ giữa từ: apple, bag, can, hat.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w06_en2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "\"hat\" là món đồ gì?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w06_en2_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "hat",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w06_en2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Bé đội lên đầu khi đi dưới trời nắng!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w07_vn1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Tiếng nào chứa vần \"ăn\"?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w07_vn1_sample",
+      "category": "speak_sample",
+      "lang": "vi-VN",
+      "text": "Tiếng nào chứa vần ăn?",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w07_vn1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Chữ \"ă\" (có dấu trăng) đi với chữ \"n\".",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w07_vn2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Tiếng nào chứa vần \"ên\"?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w07_vn2_sample",
+      "category": "speak_sample",
+      "lang": "vi-VN",
+      "text": "Tiếng nào chứa vần ên?",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w07_vn2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Vần \"ên\" có chữ ê đội mũ.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w07_m1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Chiếc đĩa ăn cơm thường có dạng hình gì?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w07_m1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Hình này không có góc nhọn nào, lăn được rất êm.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w07_m2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Hình tam giác có mấy cạnh?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w07_m2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "\"Tam\" có nghĩa là ba nhé bé!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w07_en1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Trong phòng ngủ (Unit 4), \"duck\" là con gì?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w07_en1_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "duck",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w07_en1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Bạn nhỏ hay bơi trên ao và kêu cạp cạp.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w07_en2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "\"dog\" nghĩa là con vật nào?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w07_en2_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "dog",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w07_en2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Bạn nhỏ hay sủa gâu gâu và giữ nhà.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w08_vn1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Tiếng nào chứa vần \"ai\"?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w08_vn1_sample",
+      "category": "speak_sample",
+      "lang": "vi-VN",
+      "text": "Tiếng nào chứa vần ai?",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w08_vn1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Phân biệt vần \"ai\" (i ngắn) với \"ay\" (y dài).",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w08_vn2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Tiếng nào chứa vần \"ôm\"?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w08_vn2_sample",
+      "category": "speak_sample",
+      "lang": "vi-VN",
+      "text": "Tiếng nào chứa vần ôm?",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w08_vn2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Chữ \"ô\" đội mũ đi cùng chữ \"m\".",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w08_m1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Ghép 2 hình tam giác vuông giống nhau có thể tạo thành hình nào?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w08_m1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Các cạnh thẳng ghép vào nhau không thể tạo hình cong tròn.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w08_m2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Xếp 4 que tính dài bằng nhau khép kín thành hình nào?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w08_m2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Hình có 4 cạnh dài bằng nhau và 4 góc vuông.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w08_en1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Ôn tập Units 1–4:. Bé nối các cặp đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w08_en1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Bốn từ Unit 4 đều bắt đầu bằng chữ D!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w08_en2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "\"desk\" là đồ vật nào trong lớp?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w08_en2_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "desk",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w08_en2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Nơi bé đặt sách vở lên ngồi viết bài.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w09_vn1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Tiếng nào chứa vần \"au\"?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w09_vn1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Chữ a không có dấu mũ đi với chữ u.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w09_vn2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Chọn tiếng có vần \"ao\":. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w09_vn2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Đọc chậm: s - ao - sao.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w09_m1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "3 + 2 = ?. Bé nhập đáp án nhé!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w09_m1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Đếm tổng số chấm tròn trên hình.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w09_m2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "4 + 3 = ?. Bé nhập đáp án nhé!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w09_m2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Từ 4 đếm thêm 3: 5, 6, 7.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w09_en1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Trong Unit 5, \"milk\" nghĩa là gì?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w09_en1_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "milk",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w09_en1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Thức uống trắng rất tốt cho xương của bé!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w09_en2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "\"chips\" nghĩa là món ăn nào?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w09_en2_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "chips",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w09_en2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Món giòn màu vàng ăn kèm tương cà.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w10_vn1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Chọn tiếng mang vần \"oc\":. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w10_vn1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Chữ \"o\" tròn (không mũ) đi với chữ \"c\".",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w10_vn2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Tiếng nào chứa vần \"at\"?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w10_vn2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Chữ \"a\" không dấu phụ đi với \"t\".",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w10_m1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "5 + 4 = ?. Bé nhập đáp án nhé!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w10_m1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Giữ 5 trong đầu, đếm thêm 4 ngón tay.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w10_m2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "6 + 2 = ?. Bé nhập đáp án nhé!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w10_m2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Đếm thêm 2 bước từ 6: 7, 8.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w10_en1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "\"chicken\" nghĩa là gì?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w10_en1_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "chicken",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w10_en1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Món gà rán giòn rụm trong Unit 5!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w10_en2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Nối từ vựng Unit 5 với nghĩa đúng:. Bé nối các cặp đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w10_en2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Đều là món ăn ngon trong cửa hàng Unit 5!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w11_vn1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Tiếng nào chứa vần \"ap\"?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w11_vn1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Chữ \"a\" thường ghép với chữ \"p\".",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w11_vn2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Tiếng nào chứa vần \"it\"?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w11_vn2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Chữ \"i\" đi cùng chữ \"t\".",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w11_m1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "8 - 3 = ?. Bé nhập đáp án nhé!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w11_m1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Đếm số chấm tròn màu xanh còn lại.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w11_m2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "7 - 2 = ?. Bé nhập đáp án nhé!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w11_m2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Từ 7 đếm lùi 2 bước: 6, 5.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w11_en1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Trong lớp học (Unit 6), \"pencil\" là gì?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w11_en1_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "pencil",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w11_en1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Đồ dùng để vẽ và viết có thể tẩy được.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w11_en2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "\"bell\" (Unit 6) nghĩa là gì?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w11_en2_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "bell",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w11_en2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Kêu \"reng reng\" báo giờ vào lớp!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w12_vn1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Tiếng nào chứa vần \"anh\"?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w12_vn1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Vần \"anh\" có chữ a + n + h.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w12_vn2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Tiếng nào chứa vần \"êp\"?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w12_vn2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Chữ \"ê\" đội mũ đi cùng chữ \"p\".",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w12_m1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "10 - 4 = ?. Bé nhập đáp án nhé!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w12_m1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Gập 4 ngón từ 10 ngón tay nhé!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w12_m2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "9 - 5 = ?. Bé nhập đáp án nhé!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w12_m2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Đếm số chấm tròn còn lại trên hình nhé.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w12_en1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Từ \"red\" chỉ màu gì?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w12_en1_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "red",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w12_en1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Màu của càng Bé Cua đấy!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w12_en2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "\"pen\" nghĩa là gì?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w12_en2_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "pen",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w12_en2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Đồ dùng viết bài bắt đầu bằng chữ P.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w13_vn1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Chọn tiếng chứa vần \"ông\":. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w13_vn1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Chữ ô đội mũ đi cùng ng.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w13_vn2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Tiếng nào chứa vần \"iên\"?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w13_vn2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Tìm ba chữ i + ê + n đứng cạnh nhau.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w13_m1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Nối phép tính bảng cộng/trừ PV 10:. Bé nối các cặp đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w13_m1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Tính từng phép thật bình tĩnh nhé!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w13_m2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "5 + 3 = ?. Bé nhập đáp án nhé!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w13_m2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Từ 5 đếm thêm 3 bước: 6, 7, 8.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w13_en1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "\"garden\" (Unit 7) nghĩa là gì?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w13_en1_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "garden",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w13_en1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Nơi có nhiều hoa và cây xanh quanh nhà.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w13_en2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "\"goat\" nghĩa là con vật nào?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w13_en2_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "goat",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w13_en2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Bạn nhỏ có cặp sừng cong, thích ăn lá cây.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w14_vn1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Tiếng nào chứa vần \"uôi\"?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w14_vn1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Tìm ba chữ u + ô + i đứng cạnh nhau.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w14_vn2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Tiếng nào chứa vần \"ươi\"?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w14_vn2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Tìm ba chữ ư + ơ + i đứng cạnh nhau.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w14_m1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "7 + 3 - 4 = ?. Bé nhập đáp án nhé!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w14_m1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Tính 7 + 3 = 10 trước, rồi lấy 10 - 4.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w14_m2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "6 + 4 - 2 = ?. Bé nhập đáp án nhé!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w14_m2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "6 + 4 = 10, rồi lấy 10 - 2 nhé.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w14_en1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Nối từ vựng Unit 7:. Bé nối các cặp đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w14_en1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Bốn từ đều bắt đầu bằng chữ G!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w14_en2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "\"gate\" nghĩa là gì?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w14_en2_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "gate",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w14_en2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Bé mở ra khi bước vào khu vườn nhà.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w15_vn1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Tiếng nào chứa vần \"oa\"?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w15_vn1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Tìm chữ \"o\" đứng trước chữ \"a\".",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w15_vn2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Tiếng nào chứa vần \"ươn\"?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w15_vn2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Kết thúc bằng chữ \"n\" (không phải \"ng\").",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w15_m1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Viên xúc xắc có dạng khối gì?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w15_m1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Tất cả 6 mặt đều là hình vuông bằng nhau.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w15_m2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Hộp sữa tươi hình chữ nhật dài có dạng khối gì?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w15_m2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Các mặt của hộp là hình chữ nhật.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w15_en1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Trong công viên (Unit 8), \"horse\" là con gì?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w15_en1_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "horse",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w15_en1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Bạn nhỏ chạy nhanh, kêu hí hí.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w15_en2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "\"head\" là bộ phận nào trên cơ thể?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w15_en2_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "head",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w15_en2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Nơi bé đội chiếc mũ xinh.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w16_vn1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Chọn tiếng chứa vần \"uân\":. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w16_vn1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Vần \"uân\" có chữ u + â + n.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w16_vn2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Tiếng nào chứa vần \"uyên\"?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w16_vn2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Tìm vần có chữ u + y + ê + n.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w16_m1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Khi xếp 3 quyển vở chồng lên nhau, quyển sát mặt bàn ở vị trí nào?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w16_m1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Quyển chạm vào mặt bàn nằm thấp nhất.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w16_m2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Khi xếp hàng chào cờ, bạn đứng ngay trước mặt em ở vị trí nào?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w16_m2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Em nhìn thấy lưng bạn ấy ở ngay phía trước.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w16_en1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Nối bộ phận cơ thể Unit 8:. Bé nối các cặp đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w16_en1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Tất cả đều bắt đầu bằng chữ H!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w16_en2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "\"hand\" nghĩa là gì?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w16_en2_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "hand",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w16_en2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Bé giơ lên vẫy chào bạn bè!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w17_vn1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Ôn tập HK1 — Nối tiếng tạo từ đúng:. Bé nối các cặp đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w17_vn1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Đọc nối từng cặp từ trái sang phải nhé!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w17_vn2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Tiếng nào chứa vần \"inh\"?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w17_vn2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Vần \"inh\" có chữ i + n + h.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w17_m1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "6 + 4 = ?. Bé nhập đáp án nhé!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w17_m1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "6 và 4 gộp lại thành số tròn chục!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w17_m2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Ôn tập HK1 — Nối phép tính với kết quả:. Bé nối các cặp đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w17_m2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Mọi số trừ 0 vẫn bằng chính nó nhé!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w17_en1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Review HK1: \"I have a red bag.\" nghĩa là gì?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w17_en1_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "I have a red bag",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w17_en1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "red = đỏ, bag = túi.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w17_en2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Review 2 — Nối từ Units 5–8:. Bé nối các cặp đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w17_en2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Nhớ các bài Unit 5, 6, 7, 8 nha!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w18_vn1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Sắp xếp thành câu tổng kết HK1:. Bé xếp các thẻ chữ theo đúng thứ tự nha!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w18_vn1_sample",
+      "category": "speak_sample",
+      "lang": "vi-VN",
+      "text": "Bé chăm học bài",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w18_vn1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Chữ viết hoa \"Bé\" đứng đầu câu!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w18_vn2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Đọc câu \"Mặt trời mọc sáng rực.\", điều gì đang sáng rực?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w18_vn2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Tìm sự vật đứng ở đầu câu.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w18_m1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "9 - 6 + 5 = ?. Bé nhập đáp án nhé!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w18_m1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Tính 9 - 6 = 3, sau đó 3 + 5.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w18_m2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "10 - 3 + 2 = ?. Bé nhập đáp án nhé!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w18_m2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "10 - 3 = 7, sau đó 7 + 2 nhé.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w18_en1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Ôn tập HK1 — Nối từ tiếng Anh:. Bé nối các cặp đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w18_en1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Từ nào quen thuộc nhất bé nối trước nhé!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w18_en2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Khi muốn chào bạn \"Xin chào!\", bé nói:",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w18_en2_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "Hello!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w18_en2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Lời chào vui vẻ khi gặp nhau buổi sáng.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w19_vn1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Điền chữ đúng vào chỗ trống: \"...ọn lửa\". Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w19_vn1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Trước \"o\" dùng \"ng\", trước \"e, ê, i\" mới dùng \"ngh\".",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w19_vn2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Điền chữ đúng vào chỗ trống: \"...ỉ ngơi\". Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w19_vn2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Trước chữ \"i\" ta viết \"ngh\" nhé!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w19_m1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Số gồm 1 chục và 4 đơn vị là số mấy?. Bé nhập đáp án nhé!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w19_m1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Viết chữ số hàng chục (1) trước, hàng đơn vị (4) sau.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w19_m2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Điền dấu thích hợp: 12 ... 15. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w19_m2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Cùng 1 chục, so sánh 2 với 5.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w19_en1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Ở cửa hàng (Unit 9), \"clock\" là đồ vật nào?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w19_en1_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "clock",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w19_en1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Vật giúp bé xem giờ học mỗi sáng.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w19_en2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "\"pot\" (Unit 9) nghĩa là gì?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w19_en2_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "pot",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w19_en2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Mẹ dùng để nấu canh ngon trong bếp.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w20_vn1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Từ nào nói về đôi bàn tay khéo léo?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w20_vn1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Việc cần dùng ngón tay thật khéo.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w20_vn2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Ghép thành cụm từ \"bàn tay khéo\":. Bé xếp các thẻ chữ theo đúng thứ tự nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w20_vn2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Bắt đầu với tiếng \"bàn\" nhé!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w20_m1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Số nào là số tròn chục?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w20_m1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Số tròn chục luôn có chữ số 0 ở tận cùng.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w20_m2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Số 30 gồm mấy chục?. Bé nhập đáp án nhé!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w20_m2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "30 = 10 + 10 + 10.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w20_en1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Nối từ vựng Unit 9:. Bé nối các cặp đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w20_en1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Đều có âm /ɒ/ ngắn của chữ O.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w20_en2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "\"mop\" nghĩa là đồ vật nào?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w20_en2_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "mop",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w20_en2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Dụng cụ giúp lau sàn nhà sạch bóng.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w21_vn1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Trong mái ấm gia đình, ai là người sinh ra em?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w21_vn1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Người luôn yêu thương và chăm sóc em từ nhỏ.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w21_vn2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Xếp thành câu \"Con yêu mẹ.\":. Bé xếp các thẻ chữ theo đúng thứ tự nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w21_vn2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Chữ viết hoa \"Con\" đứng đầu câu!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w21_m1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Số gồm 6 chục và 5 đơn vị là số mấy?. Bé nhập đáp án nhé!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w21_m1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "6 ở hàng chục, 5 ở hàng đơn vị.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w21_m2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Số liền sau của 49 là số mấy?. Bé nhập đáp án nhé!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w21_m2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Đếm tiếp sau 49: 48, 49, ...",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w21_en1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Ở sở thú (Unit 10), \"monkey\" là con gì?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w21_en1_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "monkey",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w21_en1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Bạn nhỏ rất thích leo cây và ăn chuối!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w21_en2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "\"mouse\" là con vật nào?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w21_en2_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "mouse",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w21_en2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Bạn nhỏ xíu kêu chít chít.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w22_vn1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Từ nào chỉ người ở trường học?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w22_vn1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Người dạy bé đọc chữ và làm toán mỗi ngày.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w22_vn2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Nối tiếng để tạo từ về trường học:. Bé nối các cặp đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w22_vn2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Ghép hai tiếng lại cho thật quen tai nhé!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w22_m1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "So sánh hai số: 58 ... 62. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w22_m1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "So sánh hàng chục trước: 5 chục bé hơn 6 chục.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w22_m2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "So sánh hai số: 74 ... 68. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w22_m2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "7 chục lớn hơn 6 chục.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w22_en1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "\"mango\" nghĩa là quả gì?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w22_en1_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "mango",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w22_en1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Quả màu vàng thơm ngọt mùa hè.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w22_en2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Nối từ vựng Unit 10:. Bé nối các cặp đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w22_en2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Tất cả đều bắt đầu bằng chữ M!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w23_vn1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Điền âm đúng: \"...im hót\". Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w23_vn1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Đọc nhẹ là \"ch\": chim hót trên cành.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w23_vn2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Điền âm đúng: \"ngôi ...ao\". Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w23_vn2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Ngôi sao lấp lánh trên trời viết bằng \"s\".",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w23_m1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Cái bút chì dài hơn hay cục tẩy dài hơn?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w23_m1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Đặt hai đồ vật cạnh nhau trên bàn để tưởng tượng nhé.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w23_m2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Đồ vật nào dài hơn?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w23_m2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "So sánh chiều dài ngoài đời thực.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w23_en1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Ở trạm xe (Unit 11), \"bus\" nghĩa là gì?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w23_en1_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "bus",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w23_en1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Chiếc xe to chở được nhiều bạn nhỏ.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w23_en2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "\"truck\" nghĩa là xe gì?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w23_en2_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "truck",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w23_en2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Chiếc xe to chở hàng hoá nặng.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w24_vn1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Cây bàng ở sân trường vào mùa hè thường có tán lá thế nào?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w24_vn1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Tán cây che nắng cho các bạn chơi đùa.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w24_vn2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Từ nào chỉ cây cối ở sân trường?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w24_vn2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Tìm sự vật có lá và toả bóng mát.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w24_m1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Đơn vị đo độ dài \"cm\" đọc là gì?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w24_m1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Dùng trên thước kẻ học sinh để đo độ dài.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w24_m2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Một dải giấy đặt từ vạch 0 đến vạch 8 trên thước cm. Dải giấy dài mấy cm?. Bé nhập đáp án nhé!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w24_m2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Từ vạch 0 đến vạch số mấy thì dài bấy nhiêu cm.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w24_en1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "\"sun\" nghĩa là gì?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w24_en1_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "sun",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w24_en1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Tỏa ánh nắng vàng mỗi buổi sáng.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w24_en2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "\"running\" (Unit 11) nghĩa là đang làm gì?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w24_en2_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "running",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w24_en2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Hoạt động nhanh chân khi chạy đua trên sân!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w25_vn1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Điền âm đúng: \"cái ...éo\". Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w25_vn1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Trước e, ê, i ta viết chữ \"k\" nhé!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w25_vn2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Điền âm đúng: \"...ế đá\". Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w25_vn2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Trước \"ê\" ta viết \"gh\" nhé!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w25_m1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "14 + 3 = ?. Bé nhập đáp án nhé!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w25_m1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Cộng 4 + 3 = 7, giữ nguyên 1 chục.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w25_m2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "22 + 5 = ?. Bé nhập đáp án nhé!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w25_m2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Cộng đơn vị: 2 + 5 = 7, giữ nguyên 2 chục.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w25_en1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Ở bên hồ (Unit 12), \"lake\" nghĩa là gì?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w25_en1_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "lake",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w25_en1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Nơi có mặt nước phẳng lặng.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w25_en2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "\"leaf\" (Unit 12) nghĩa là gì?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w25_en2_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "leaf",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w25_en2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Màu xanh mọc trên cành cây.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w26_vn1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Khi bé luôn nói thật thà, không nói dối, mọi người sẽ cảm thấy thế nào?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w26_vn1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Nhớ bài học về tính trung thực nhé!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w26_vn2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Xếp thành câu \"Bé nói thật thà.\":. Bé xếp các thẻ chữ theo đúng thứ tự nha!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w26_m1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "25 + 14 = ?. Bé nhập đáp án nhé!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w26_m1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Đơn vị: 5 + 4 = 9. Chục: 2 + 1 = 3.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w26_m2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "32 + 26 = ?. Bé nhập đáp án nhé!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w26_m2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Đơn vị: 2 + 6 = 8. Chục: 3 + 2 = 5.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w26_en1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Nối từ vựng Unit 12:. Bé nối các cặp đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w26_en1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Đều bắt đầu bằng chữ L trong Unit 12!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w26_en2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "\"lemon\" nghĩa là quả gì?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w26_en2_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "lemon",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w26_en2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Quả có vị chua, dùng pha nước uống mát.",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w27_vn1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Trước \"a\" dùng \"c\".",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w27_vn2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Ôn tập giữa kỳ 2 — Nối thành từ đúng:. Bé nối các cặp đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w27_vn2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Đọc nối từng cặp từ trái sang phải.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w27_m1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "17 - 3 = ?. Bé nhập đáp án nhé!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w27_m1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Lấy 7 - 3 = 4, giữ nguyên 1 chục.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w27_m2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "28 - 5 = ?. Bé nhập đáp án nhé!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w27_m2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Đơn vị: 8 - 5 = 3, giữ nguyên 2 chục.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w27_en1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Review 3: \"I see a monkey.\" nghĩa là gì?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w27_en1_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "I see a monkey",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w27_en1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "see = nhìn thấy, monkey = con khỉ.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w27_en2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Review 3 — Nối từ Units 9–12:. Bé nối các cặp đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w27_en2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Nhớ các bài Unit 9, 10, 11, 12 nhé!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w28_vn1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Tiếng nào có vần giống tiếng \"biển\"?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w28_vn1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Đều có vần \"iên\" nhé!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w28_vn2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Từ nào chỉ màu sắc tươi sáng?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w28_vn2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Màu của nắng và bông hoa hướng dương.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w28_m1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "48 - 25 = ?. Bé nhập đáp án nhé!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w28_m1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Đơn vị: 8 - 5 = 3. Chục: 4 - 2 = 2.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w28_m2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "67 - 32 = ?. Bé nhập đáp án nhé!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w28_m2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Đơn vị: 7 - 2 = 5. Chục: 6 - 3 = 3.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w28_en1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Ở căng-tin (Unit 13), \"bananas\" nghĩa là gì?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w28_en1_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "bananas",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w28_en1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Món khoái khẩu của chú khỉ!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w28_en2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "\"nuts\" (Unit 13) nghĩa là gì?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w28_en2_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "nuts",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w28_en2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Món ăn nhỏ giòn như hạt lạc, hạt điều.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w29_vn1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Xếp thành câu kể cuối tuần:. Bé xếp các thẻ chữ theo đúng thứ tự nha!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w29_vn2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Điền âm đúng: \"con ...âu\". Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w29_vn2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Con vật kéo cày trên đồng ruộng viết bằng \"tr\".",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w29_m1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "30 + 20 = ?. Bé nhập đáp án nhé!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w29_m1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "3 chục + 2 chục = 5 chục.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w29_m2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Nối phép tính không nhớ trong PV 100:. Bé nối các cặp đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w29_m2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Tính hàng đơn vị rồi hàng chục nhé!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w29_en1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "\"noodles\" nghĩa là món gì?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w29_en1_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "noodles",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w29_en1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Món ăn có sợi dài trong bát nước nóng!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w29_en2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Nối món ăn (Unit 13 & ôn tập):. Bé nối các cặp đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w29_en2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Tất cả đều là đồ ăn thơm ngon!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w30_vn1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Khi đèn giao thông chuyển màu ĐỎ, mọi người cần làm gì?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w30_vn1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Đèn đỏ báo hiệu dừng lại để đảm bảo an toàn.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w30_vn2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Khi qua đường ở ngã tư, bé cần đi ở đâu?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w30_vn2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Có các vạch trắng song song cho người đi bộ.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w30_m1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Kim dài chỉ số 12, kim ngắn chỉ số 7 là mấy giờ?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w30_m1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Kim ngắn chỉ giờ, kim dài ở số 12 là giờ đúng.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w30_m2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Kim dài chỉ số 12, kim ngắn chỉ số 9 là mấy giờ?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w30_m2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Nhìn kim ngắn chỉ số 9 là 9 giờ.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w30_en1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Ở tiệm đồ chơi (Unit 14), \"teddy bear\" là gì?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w30_en1_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "teddy bear",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w30_en1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Bạn đồ chơi mềm mại bé hay ôm ngủ.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w30_en2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "\"tiger\" (Unit 14) là con vật nào?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w30_en2_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "tiger",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w30_en2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Bạn lớn có bộ lông vằn cam đen.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w31_vn1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Hành động nào giúp bảo vệ môi trường xanh - sạch - đẹp?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w31_vn1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Chọn việc làm giữ sân trường luôn sạch sẽ.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w31_vn2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Xếp thành câu \"Em yêu cây xanh.\":. Bé xếp các thẻ chữ theo đúng thứ tự nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w31_vn2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Chữ viết hoa \"Em\" đứng đầu câu!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w31_m1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Một tuần lễ có mấy ngày?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w31_m1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Từ thứ Hai đến Chủ nhật nhé!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w31_m2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Hôm qua là thứ Hai, vậy hôm nay là thứ mấy?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w31_m2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Đếm tiếp sau thứ Hai nhé!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w31_en1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "\"turtle\" nghĩa là con vật nào?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w31_en1_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "turtle",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w31_en1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Bạn nhỏ mang chiếc mai cứng trên lưng.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w31_en2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "\"top\" (Unit 14) là đồ chơi nào?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w31_en2_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "top",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w31_en2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Đồ chơi xoay tít vòng tròn trên mặt bàn.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w32_vn1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Từ nào viết hoa đúng tên riêng Việt Nam?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w32_vn1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Cả hai tiếng trong tên địa danh đều viết hoa chữ cái đầu.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w32_vn2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Từ nào nói về quê hương tươi đẹp?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w32_vn2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Khung cảnh rộng mênh mông xanh mướt hoặc vàng óng.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w32_m1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Hôm nay là thứ Năm, vậy ngày mai là thứ mấy?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w32_m1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Đếm tiếp sau thứ Năm nhé!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w32_m2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Bé vào học lúc kim ngắn chỉ 8, kim dài chỉ 12. Đó là mấy giờ?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w32_m2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Kim ngắn chỉ số 8 đấy bé.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w32_en1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Ở sân bóng (Unit 15), \"football\" nghĩa là gì?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w32_en1_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "football",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w32_en1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Môn thể thao đá quả bóng vào khung thành!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w32_en2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "\"father\" (Unit 15) là ai trong gia đình?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w32_en2_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "father",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w32_en2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Người đàn ông thương yêu và dắt bé đi đá bóng.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w33_vn1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Cuối câu hỏi \"Biển có đẹp không...\" ta dùng dấu gì?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w33_vn1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Câu có từ \"không\" dùng để hỏi người khác.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w33_vn2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Xếp thành câu \"Biển xanh thật đẹp.\":. Bé xếp các thẻ chữ theo đúng thứ tự nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w33_vn2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Chữ viết hoa \"Biển\" đứng đầu câu!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w33_m1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Số lớn nhất trong dãy 45, 72, 68, 59 là:. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w33_m1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Số có hàng chục lớn nhất (7) là lớn nhất.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w33_m2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "24 + 13 = ?. Bé nhập đáp án nhé!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w33_m2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Đơn vị: 4 + 3 = 7. Chục: 2 + 1 = 3.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w33_en1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Ở nhà (Unit 16), \"window\" nghĩa là gì?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w33_en1_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "window",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w33_en1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Mở ra để đón gió biển mát lành vào phòng!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w33_en2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "\"water\" (Unit 16) nghĩa là gì?",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w33_en2_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "water",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w33_en2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Bé uống mỗi ngày để cơ thể khoẻ mạnh.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w34_vn1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Dấu chấm (.) dùng ở cuối loại câu nào?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w34_vn1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Ví dụ: \"Hôm nay trời nắng đẹp.\"",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w34_vn2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Nối câu với dấu câu đúng ở cuối:. Bé nối các cặp đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w34_vn2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Câu hỏi dùng (?), câu kể dùng (.) nhé!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w34_m1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Một quyển vở dài khoảng 20 đơn vị gì?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w34_m1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Dùng đơn vị đo độ dài trên thước kẻ nhé!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w34_m2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "35 - 12 = ?. Bé nhập đáp án nhé!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w34_m2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Đơn vị: 5 - 2 = 3. Chục: 3 - 1 = 2.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w34_en1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Review 4 — Nối từ tiếng Anh cuối năm:. Bé nối các cặp đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w34_en1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Nhớ các bài Unit 13–16 vừa học nha!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w34_en2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Review 4: \"Look at the teddy bear.\" nghĩa là:",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w34_en2_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "Look at the teddy bear",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w34_en2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "teddy bear = chú gấu bông.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w35_vn1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Xếp câu chúc mừng hoàn thành lớp 1:. Bé xếp các thẻ chữ theo đúng thứ tự nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w35_vn1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Bắt đầu với \"Bé\" và kết thúc bằng \"lớp 1.\"",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w35_vn2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Từ nào viết đúng quy tắc chính tả lớp 1?. Bé chọn đáp án đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w35_vn2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Trước \"e, ê, i\" ta viết \"gh\" nhé!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w35_m1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "30 + 25 = ?. Bé nhập đáp án nhé!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w35_m1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Hàng chục 3 + 2 = 5; hàng đơn vị 0 + 5 = 5.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w35_m2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "50 + 50 = ?. Bé nhập đáp án nhé!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w35_m2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "5 chục cộng 5 chục bằng 10 chục (một trăm)!",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w35_en1_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Muốn nói \"Hẹn gặp lại!\" bằng tiếng Anh, bé nói:",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w35_en1_sample",
+      "category": "speak_sample",
+      "lang": "en-US",
+      "text": "Goodbye! See you again!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w35_en1",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Lời chào tạm biệt khi kết thúc buổi học.",
+      "file": ""
+    },
+    {
+      "id": "q_k1_w35_en2_prompt",
+      "category": "question",
+      "lang": "vi-VN",
+      "text": "Nối lời giao tiếp tiếng Anh cuối năm:. Bé nối các cặp đúng nha!",
+      "file": ""
+    },
+    {
+      "id": "hint_k1_w35_en2",
+      "category": "hint",
+      "lang": "vi-VN",
+      "text": "Nối những lời chào bé hay dùng nhất mỗi ngày!",
+      "file": ""
+    },
+    {
+      "id": "hint_g1_vn_1",
       "category": "hint",
       "lang": "vi-VN",
       "text": "Con tìm chữ bắt đầu bằng nét thẳng và bụng tròn bên phải nhé!",
@@ -1313,7 +4582,7 @@
       "file": ""
     },
     {
-      "id": "q_g1_vn_2_hint",
+      "id": "hint_g1_vn_2",
       "category": "hint",
       "lang": "vi-VN",
       "text": "Dấu sắc xiên lên bên phải như tia nắng vươn lên cao.",
@@ -1334,7 +4603,7 @@
       "file": ""
     },
     {
-      "id": "q_g1_vn_3_hint",
+      "id": "hint_g1_vn_3",
       "category": "hint",
       "lang": "vi-VN",
       "text": "Mình gọi tiếng \"bà\" trước nhé!",
@@ -1344,7 +4613,7 @@
       "id": "q_g1_vn_4_prompt",
       "category": "question",
       "lang": "vi-VN",
-      "text": "Điền âm đúng vào chỗ trống: \"...ế gỗ\". g hay gh? Bé chọn đáp án đúng nha!",
+      "text": "Điền âm đúng vào chỗ trống: \"...ế gỗ\". Bé chọn đáp án đúng nha!",
       "file": ""
     },
     {
@@ -1355,28 +4624,14 @@
       "file": ""
     },
     {
-      "id": "q_g1_vn_4_hint",
+      "id": "hint_g1_vn_4",
       "category": "hint",
       "lang": "vi-VN",
       "text": "Trước i, e, ê ta viết \"gh\" nhé!",
       "file": ""
     },
     {
-      "id": "q_g1_vn_5_prompt",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Tiếng nào chứa vần \"ai\"?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "q_g1_vn_5_sample",
-      "category": "speak_sample",
-      "lang": "vi-VN",
-      "text": "Tiếng nào chứa vần ai?",
-      "file": ""
-    },
-    {
-      "id": "q_g1_vn_5_hint",
+      "id": "hint_g1_vn_5",
       "category": "hint",
       "lang": "vi-VN",
       "text": "Đọc to từng từ để nghe âm cuối \"ai\" nha.",
@@ -1386,11 +4641,11 @@
       "id": "q_g1_vn_6_prompt",
       "category": "question",
       "lang": "vi-VN",
-      "text": "Nối tiếng để tạo thành từ có nghĩa:. Bé nối hai cột cho đúng cặp nhé!",
+      "text": "Nối tiếng để tạo thành từ có nghĩa:. Bé nối các cặp đúng nha!",
       "file": ""
     },
     {
-      "id": "q_g1_vn_6_hint",
+      "id": "hint_g1_vn_6",
       "category": "hint",
       "lang": "vi-VN",
       "text": "Đọc ghép thử từ trái sang phải xem có quen thuộc không nhé!",
@@ -1404,14 +4659,7 @@
       "file": ""
     },
     {
-      "id": "q_g1_vn_7_sample",
-      "category": "speak_sample",
-      "lang": "vi-VN",
-      "text": "Bé chăm học bài",
-      "file": ""
-    },
-    {
-      "id": "q_g1_vn_7_hint",
+      "id": "hint_g1_vn_7",
       "category": "hint",
       "lang": "vi-VN",
       "text": "Chữ cái viết hoa đứng đầu câu và chữ có dấu chấm đứng cuối câu nhé!",
@@ -1421,11 +4669,11 @@
       "id": "q_g1_vn_8_prompt",
       "category": "question",
       "lang": "vi-VN",
-      "text": "Chọn chữ thích hợp điền vào chỗ trống: \"...on cò\". c hay k? Bé chọn đáp án đúng nha!",
+      "text": "Chọn chữ thích hợp điền vào chỗ trống: \"...on cò\". Bé chọn đáp án đúng nha!",
       "file": ""
     },
     {
-      "id": "q_g1_vn_8_hint",
+      "id": "hint_g1_vn_8",
       "category": "hint",
       "lang": "vi-VN",
       "text": "Chữ \"k\" chỉ đứng trước i, e, ê thôi nhé!",
@@ -1439,7 +4687,7 @@
       "file": ""
     },
     {
-      "id": "q_g1_vn_9_hint",
+      "id": "hint_g1_vn_9",
       "category": "hint",
       "lang": "vi-VN",
       "text": "Câu hỏi như \"Bạn tên là gì...\" cần dấu cong cong ở cuối.",
@@ -1449,18 +4697,11 @@
       "id": "q_g1_en_1_prompt",
       "category": "question",
       "lang": "vi-VN",
-      "text": "Từ tiếng Anh nào có nghĩa là \"quả bóng\"?. Bé chọn đáp án đúng nha!",
+      "text": "Từ tiếng Anh nào có nghĩa là \"quả bóng\"?",
       "file": ""
     },
     {
-      "id": "q_g1_en_1_sample",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "ball",
-      "file": ""
-    },
-    {
-      "id": "q_g1_en_1_hint",
+      "id": "hint_g1_en_1",
       "category": "hint",
       "lang": "vi-VN",
       "text": "Bắt đầu bằng chữ B và nghe gần giống \"bôn\".",
@@ -1470,7 +4711,7 @@
       "id": "q_g1_en_2_prompt",
       "category": "question",
       "lang": "vi-VN",
-      "text": "\"cat\" nghĩa là con vật nào?. Bé chọn đáp án đúng nha!",
+      "text": "\"cat\" nghĩa là con vật nào?",
       "file": ""
     },
     {
@@ -1481,7 +4722,7 @@
       "file": ""
     },
     {
-      "id": "q_g1_en_2_hint",
+      "id": "hint_g1_en_2",
       "category": "hint",
       "lang": "vi-VN",
       "text": "Bạn nhỏ hay kêu \"meo meo\" trong nhà đấy!",
@@ -1491,11 +4732,11 @@
       "id": "q_g1_en_3_prompt",
       "category": "question",
       "lang": "vi-VN",
-      "text": "Nối từ tiếng Anh với nghĩa tiếng Việt:. Bé nối hai cột cho đúng cặp nhé!",
+      "text": "Nối từ tiếng Anh với nghĩa tiếng Việt:. Bé nối các cặp đúng nha!",
       "file": ""
     },
     {
-      "id": "q_g1_en_3_hint",
+      "id": "hint_g1_en_3",
       "category": "hint",
       "lang": "vi-VN",
       "text": "Bấm một từ bên trái rồi bấm nghĩa tương ứng bên phải nhé!",
@@ -1505,18 +4746,11 @@
       "id": "q_g1_en_4_prompt",
       "category": "question",
       "lang": "vi-VN",
-      "text": "Từ \"red\" chỉ màu nào?. Bé chọn đáp án đúng nha!",
+      "text": "Từ \"red\" chỉ màu nào?",
       "file": ""
     },
     {
-      "id": "q_g1_en_4_sample",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "red",
-      "file": ""
-    },
-    {
-      "id": "q_g1_en_4_hint",
+      "id": "hint_g1_en_4",
       "category": "hint",
       "lang": "vi-VN",
       "text": "Màu của quả táo chín và hoa hồng đỏ rực!",
@@ -1526,7 +4760,7 @@
       "id": "q_g1_en_5_prompt",
       "category": "question",
       "lang": "vi-VN",
-      "text": "Xếp thành câu \"Đây là một cái bút\":. Bé xếp các thẻ chữ theo đúng thứ tự nha!",
+      "text": "Xếp thành câu \"Đây là một cái bút\":",
       "file": ""
     },
     {
@@ -1537,7 +4771,7 @@
       "file": ""
     },
     {
-      "id": "q_g1_en_5_hint",
+      "id": "hint_g1_en_5",
       "category": "hint",
       "lang": "vi-VN",
       "text": "Câu bắt đầu bằng \"This is ...\".",
@@ -1547,18 +4781,11 @@
       "id": "q_g1_en_6_prompt",
       "category": "question",
       "lang": "vi-VN",
-      "text": "Trong vườn thú, \"monkey\" là con gì?. Bé chọn đáp án đúng nha!",
+      "text": "Trong vườn thú, \"monkey\" là con gì?",
       "file": ""
     },
     {
-      "id": "q_g1_en_6_sample",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "monkey",
-      "file": ""
-    },
-    {
-      "id": "q_g1_en_6_hint",
+      "id": "hint_g1_en_6",
       "category": "hint",
       "lang": "vi-VN",
       "text": "Bạn nhỏ rất thích leo trèo và ăn chuối.",
@@ -1568,3353 +4795,14 @@
       "id": "q_g1_en_7_prompt",
       "category": "question",
       "lang": "vi-VN",
-      "text": "Nối số đếm tiếng Anh với con số:. Bé nối hai cột cho đúng cặp nhé!",
+      "text": "Nối số đếm tiếng Anh với con số:. Bé nối các cặp đúng nha!",
       "file": ""
     },
     {
-      "id": "q_g1_en_7_hint",
+      "id": "hint_g1_en_7",
       "category": "hint",
       "lang": "vi-VN",
       "text": "Nhẩm đếm one, two, three, four, five... nhé!",
-      "file": ""
-    },
-    {
-      "id": "story_g1_math",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Bé có 4 chiếc bút màu, mẹ cho thêm 3 chiếc. Bé có tất cả mấy chiếc?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "story_g1_math_sample",
-      "category": "speak_sample",
-      "lang": "vi-VN",
-      "text": "Bé có 4 chiếc bút màu, mẹ cho thêm 3 chiếc. Bé có tất cả mấy chiếc?",
-      "file": ""
-    },
-    {
-      "id": "story_g1_math_hint",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Lấy 4 cộng thêm 3 nhé!",
-      "file": ""
-    },
-    {
-      "id": "story_g2_math",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Lan gấp được 15 ngôi sao, cho em 6 ngôi sao. Lan còn lại mấy ngôi sao?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "story_g2_math_hint",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "\"cho em\" nghĩa là làm phép trừ: 15 - 6.",
-      "file": ""
-    },
-    {
-      "id": "story_g3_math",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Mỗi hộp có 6 quyển vở. Hỏi 4 hộp như thế có tất cả bao nhiêu quyển vở?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "story_g3_math_hint",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Lấy 6 × 4 nhé!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w01_vn1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Âm \"b\" gồm nét thẳng dài và nét cong tròn bên phải.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w01_vn2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Chọn tiếng có dấu huyền (`):. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w01_vn2",
-      "category": "speak_sample",
-      "lang": "vi-VN",
-      "text": "Chọn tiếng có dấu huyền",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w01_vn2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Dấu huyền xiên xuống bên phải giống như sườn đồi.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w01_m1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Có mấy chấm tròn màu xanh?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w01_m1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Bé chỉ tay đếm từng chấm từ trái sang phải: 1, 2, 3, 4.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w01_m2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Đếm và nhập số chấm tròn:. Bé tính rồi bấm số kết quả nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w01_m2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Bàn tay có đúng 5 ngón tay nhé!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w01_en1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Trong sân trường, \"ball\" nghĩa là gì?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w01_en1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Đồ chơi tròn dùng để đá và ném ở sân trường.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w02_vn1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Chọn tiếng có âm \"ơ\":. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w02_vn1",
-      "category": "speak_sample",
-      "lang": "vi-VN",
-      "text": "Chọn tiếng có âm ơ",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w02_vn1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Âm \"ơ\" là chữ o có thêm chiếc móc nhỏ bên phải.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w02_vn2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Tiếng \"cọ\" mang dấu thanh nào?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w02_vn2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Nhìn dấu chấm nhỏ ở ngay bên dưới chữ \"o\".",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w02_m1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Số liền sau số 7 là số mấy?. Các số 6, 7, 8, 9, 10 Bé tính rồi bấm số kết quả nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w02_m1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Đếm tiếp sau số 7: 6, 7, ...",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w02_m2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Nối số với cách đọc đúng:. Bé nối hai cột cho đúng cặp nhé!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w02_m2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Đếm nhẩm từ 6 đến 10 để nối thật chắc nhé!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w02_en1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Từ nào bắt đầu bằng chữ \"B\"?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w02_en1",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "book",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w02_en1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Unit 1 học về các từ: ball, bike, book.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w03_vn1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Chọn tiếng chứa âm \"đ\":. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w03_vn1",
-      "category": "speak_sample",
-      "lang": "vi-VN",
-      "text": "Chọn tiếng chứa âm đ",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w03_vn1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Chữ \"đ\" có thêm một gạch ngang ở thân.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w03_vn2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Ghép tiếng thành từ \"đi học\":. Bé xếp các thẻ chữ theo đúng thứ tự nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w03_vn2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Bắt đầu bằng tiếng \"đi\" nhé!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w03_m1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Nhóm nào có NHIỀU chấm hơn?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w03_m1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "So sánh 5 với 3 trên dãy số.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w03_en1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Ở phòng ăn, \"cake\" nghĩa là gì?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w03_en1",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "cake",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w03_en1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Món ngọt rất ngon trong tiệc sinh nhật!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w03_en2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Nối từ Unit 2 với nghĩa đúng:. Bé nối hai cột cho đúng cặp nhé!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w03_en2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Tất cả đều bắt đầu bằng âm /c/!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w04_vn1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Điền âm đúng: \"...ế gỗ\". Quy tắc g / gh Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w04_vn1",
-      "category": "speak_sample",
-      "lang": "vi-VN",
-      "text": "Chọn g hay gh cho từ ghế gỗ",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w04_vn1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Trước e, ê, i ta viết \"gh\" nhé!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w04_vn2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Điền âm đúng: \"...à con\". Quy tắc g / gh Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w04_vn2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Trước a, o, ô, ơ, u, ư ta dùng \"g\" đơn.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w04_m1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Điền dấu thích hợp: 6 ... 9. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w04_m1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Đầu nhọn luôn quay về phía số bé hơn.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w04_m2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Số nào lớn nhất trong các số: 4, 8, 2, 6?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w04_m2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Tìm số đứng xa nhất về bên phải trên tia số.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w04_en1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "\"cup\" là đồ vật nào?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w04_en1",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "cup",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w04_en1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Dùng để đựng nước hoặc sữa uống mỗi ngày.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w05_vn1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Tiếng nào có âm đầu là \"nh\"?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w05_vn1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Đọc tên nơi gia đình mình cùng sống nhé!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w05_vn2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Chữ \"q\" luôn đi cùng chữ \"u\" tạo thành \"qu\".",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w05_m1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "5 gồm 3 và mấy?. Tách - gộp số (mấy và mấy) Bé tính rồi bấm số kết quả nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w05_m1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Giơ 5 ngón tay, gập 3 ngón xuống xem còn mấy ngón!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w05_m2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "4 và 2 được mấy?. Bé tính rồi bấm số kết quả nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w05_m2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Đếm thêm 2 bước từ 4: 5, 6.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w05_en1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Ở khu chợ (Unit 3), \"apple\" là quả gì?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w05_en1",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "apple",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w05_en1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Quả tròn màu đỏ hoặc xanh, giòn và ngọt.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w06_vn1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Tiếng nào có âm đầu là \"gi\"?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w06_vn1",
-      "category": "speak_sample",
-      "lang": "vi-VN",
-      "text": "Tiếng nào có âm đầu là gi?",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w06_vn1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Tìm tiếng bắt đầu bằng hai chữ g và i đứng cạnh nhau.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w06_vn2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Ghép thành từ \"con thỏ\":. Bé xếp các thẻ chữ theo đúng thứ tự nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w06_vn2",
-      "category": "speak_sample",
-      "lang": "vi-VN",
-      "text": "con thỏ",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w06_vn2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Tiếng \"con\" đứng trước nhé!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w06_m1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Chiếc đĩa ăn cơm thường có dạng hình gì?. Hình vuông, tròn, tam giác, chữ nhật Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w06_m1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Hình này không có góc nhọn nào, lăn được rất êm.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w06_m2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Hình tam giác có mấy cạnh?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w06_m2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "\"Tam\" có nghĩa là ba nhé bé!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w06_en1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Nối từ vựng Unit 3 với nghĩa đúng:. Bé nối hai cột cho đúng cặp nhé!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w06_en1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Đều có âm /æ/ giữa từ: apple, bag, can, hat.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w06_en2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "\"hat\" là món đồ gì?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w06_en2",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "hat",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w06_en2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Bé đội lên đầu khi đi dưới trời nắng!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w07_vn1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Phân biệt vần \"ai\" (i ngắn) với \"ay\" (y dài).",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w07_vn2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Tiếng nào chứa vần \"ôi\"?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w07_vn2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Tìm chữ \"ô\" có dấu mũ đi với chữ \"i\".",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w07_m1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Ghép 2 hình tam giác giống nhau có thể tạo thành hình nào?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w07_m1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Các cạnh thẳng ghép vào nhau không thể tạo hình cong tròn.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w07_en1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Trong phòng ngủ (Unit 4), \"duck\" là con gì?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w07_en1",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "duck",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w07_en1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Bạn nhỏ hay bơi trên ao và kêu cạp cạp.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w08_vn1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Nối tiếng để tạo từ đúng (Ôn tập):. Bé nối hai cột cho đúng cặp nhé!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w08_vn1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Nhớ câu chuyện \"Bác gấu đen và hai chú thỏ\"!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w08_m1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "3 + 2 = ?. Phép cộng trong phạm vi 10 Bé tính rồi bấm số kết quả nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w08_m1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Đếm tổng số chấm tròn trên hình.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w08_m2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "4 + 3 = ?. Bé tính rồi bấm số kết quả nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w08_m2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Từ 4 đếm thêm 3: 5, 6, 7.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w08_en1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Ôn tập Units 1–4:. Bé nối hai cột cho đúng cặp nhé!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w08_en1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Bốn từ Unit 4 đều bắt đầu bằng chữ D!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w09_vn1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Tiếng nào chứa vần \"au\"?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w09_vn1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Chữ a không có dấu mũ đi với chữ u.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w09_vn2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Chọn tiếng có vần \"ao\":. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w09_vn2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Đọc chậm: s - ao - sao.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w09_m1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "5 + 4 = ?. Bé tính rồi bấm số kết quả nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w09_m1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Giữ 5 trong đầu, đếm thêm 4 ngón tay.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w09_en1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Trong Unit 5, \"milk\" nghĩa là gì?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w09_en1",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "milk",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w09_en1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Thức uống trắng rất tốt cho xương của bé!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w10_vn1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Tiếng nào chứa vần \"ăn\"?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w10_vn1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Chữ \"ă\" (có dấu trăng) đi với chữ \"n\".",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w10_vn2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Ghép thành từ \"bạn tốt\":. Bé xếp các thẻ chữ theo đúng thứ tự nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w10_vn2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Tiếng \"bạn\" đứng trước nha!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w10_m1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "8 - 3 = ?. Phép trừ trong phạm vi 10 Bé tính rồi bấm số kết quả nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w10_m1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Đếm số chấm tròn màu xanh còn lại.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w10_en1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "\"chicken\" nghĩa là gì?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w10_en1",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "chicken",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w10_en1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Món gà rán giòn rụm trong Unit 5!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w11_vn1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Tiếng nào chứa vần \"ên\"?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w11_vn1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Vần \"ên\" có chữ ê đội mũ.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w11_m1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "10 - 4 = ?. Bé tính rồi bấm số kết quả nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w11_m1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Gập 4 ngón từ 10 ngón tay nhé!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w11_en1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Trong lớp học (Unit 6), \"pencil\" là gì?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w11_en1",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "pencil",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w11_en1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Đồ dùng để vẽ và viết có thể tẩy được.",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w12_vn1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Chữ ô đội mũ đi với chữ m.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w12_m1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Nối phép tính bảng cộng/trừ PV 10:. Bé nối hai cột cho đúng cặp nhé!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w12_m1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Tính từng phép thật bình tĩnh nhé!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w12_en1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Từ \"red\" chỉ màu gì?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w12_en1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Màu của càng Bé Cua đấy!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w13_vn1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Chọn tiếng mang vần \"oc\":. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w13_vn1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Chữ \"o\" tròn (không mũ) đi với chữ \"c\".",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w13_m1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Viên xúc xắc có dạng khối gì?. Khối lập phương & khối hộp chữ nhật Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w13_m1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Tất cả 6 mặt đều là hình vuông bằng nhau.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w13_en1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "\"garden\" (Unit 7) nghĩa là gì?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w13_en1",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "garden",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w13_en1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Nơi có nhiều hoa và cây xanh quanh nhà.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w14_vn1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Tiếng nào chứa vần \"at\"?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w14_vn1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Chữ \"a\" không dấu phụ đi với \"t\".",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w14_m1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Khi xếp 3 quyển vở chồng lên nhau, quyển ở sát mặt bàn ở vị trí nào?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w14_m1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Quyển chạm vào mặt bàn nằm thấp nhất.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w14_en1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Nối từ vựng Unit 7:. Bé nối hai cột cho đúng cặp nhé!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w14_en1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Bốn từ đều bắt đầu bằng chữ G!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w15_vn1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Tiếng nào chứa vần \"ap\"?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w15_vn1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Chữ \"a\" thường ghép với chữ \"p\".",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w15_m1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "7 + 3 - 4 = ?. Luyện tập cộng trừ phạm vi 10 Bé tính rồi bấm số kết quả nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w15_m1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Tính 7 + 3 = 10 trước, rồi lấy 10 - 4.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w15_en1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Trong công viên (Unit 8), \"horse\" là con gì?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w15_en1",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "horse",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w15_en1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Bạn nhỏ chạy nhanh, kêu hí hí.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w16_vn1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Chọn tiếng chứa vần \"ông\":. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w16_vn1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Chữ ô đội mũ đi cùng ng.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w16_m1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Sắp xếp các số 3, 9, 1, 7 từ BÉ đến LỚN:. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w16_m1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Số bé nhất là 1, đứng đầu tiên.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w16_en1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Nối bộ phận cơ thể Unit 8:. Bé nối hai cột cho đúng cặp nhé!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w16_en1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Tất cả đều bắt đầu bằng chữ H!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w17_vn1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Tiếng nào chứa vần \"anh\"?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w17_vn1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Vần \"anh\" có chữ a + n + h.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w17_m1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "6 + 4 = ?. Ôn tập cộng trừ HK1 Bé tính rồi bấm số kết quả nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w17_m1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "6 và 4 gộp lại thành số tròn chục!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w17_en1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Review HK1: \"I have a red bag.\" nghĩa là gì?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w17_en1",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "I have a red bag",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w17_en1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "red = đỏ, bag = túi.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w18_vn1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Sắp xếp thành câu tổng kết HK1:. Bé xếp các thẻ chữ theo đúng thứ tự nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w18_vn1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Chữ viết hoa \"Bé\" đứng đầu câu!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w18_m1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "9 - 6 + 5 = ?. Đánh giá cuối học kỳ 1 Bé tính rồi bấm số kết quả nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w18_m1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Tính 9 - 6 = 3, sau đó 3 + 5.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w18_en1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Ôn tập HK1 — Nối từ tiếng Anh:. Bé nối hai cột cho đúng cặp nhé!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w18_en1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Từ nào quen thuộc nhất bé nối trước nhé!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w19_vn1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Điền chữ đúng vào chỗ trống: \"...ọn lửa\". Chủ điểm: Tôi và các bạn Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w19_vn1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Trước \"o\" dùng \"ng\", trước \"e, ê, i\" mới dùng \"ngh\".",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w19_m1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Số gồm 1 chục và 4 đơn vị là số mấy?. Các số đến 20 Bé tính rồi bấm số kết quả nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w19_m1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Viết chữ số hàng chục (1) trước, hàng đơn vị (4) sau.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w19_en1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Ở cửa hàng (Unit 9), \"clock\" là đồ vật nào?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w19_en1",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "clock",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w19_en1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Vật giúp bé xem giờ học mỗi sáng.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w20_vn1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Từ nào nói về đôi bàn tay khéo léo?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w20_vn1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Việc cần dùng ngón tay thật khéo.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w20_m1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Số nào là số tròn chục?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w20_m1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Số tròn chục luôn có chữ số 0 ở tận cùng.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w20_en1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Nối từ vựng Unit 9:. Bé nối hai cột cho đúng cặp nhé!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w20_en1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Đều có âm /ɒ/ ngắn của chữ O.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w21_vn1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Trong mái ấm gia đình, ai là người sinh ra em?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w21_vn1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Người luôn yêu thương và chăm sóc em từ nhỏ.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w21_m1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Số gồm 6 chục và 5 đơn vị là số mấy?. Các số đến 100 Bé tính rồi bấm số kết quả nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w21_m1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "6 ở hàng chục, 5 ở hàng đơn vị.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w21_en1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Ở sở thú (Unit 10), \"monkey\" là con gì?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w21_en1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Bạn nhỏ rất thích leo cây và ăn chuối!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w22_vn1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Từ nào chỉ người ở trường học?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w22_vn1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Người dạy bé đọc chữ và làm toán mỗi ngày.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w22_m1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "So sánh hai số: 58 ... 62. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w22_m1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "So sánh hàng chục trước: 5 chục bé hơn 6 chục.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w22_en1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "\"mango\" nghĩa là quả gì?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w22_en1",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "mango",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w22_en1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Quả màu vàng thơm ngọt mùa hè.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w23_vn1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Điền âm đúng: \"...im hót\". Phân biệt ch / tr Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w23_vn1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Đọc nhẹ là \"ch\": chim hót trên cành.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w23_m1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Cái bút chì dài hơn hay cục tẩy dài hơn?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w23_m1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Đặt hai đồ vật cạnh nhau trên bàn để tưởng tượng nhé.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w23_en1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Ở trạm xe (Unit 11), \"bus\" nghĩa là gì?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w23_en1",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "bus",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w23_en1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Chiếc xe to chở được nhiều bạn nhỏ.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w24_vn1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Cây bàng ở sân trường vào mùa hè thường có tán lá thế nào?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w24_vn1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Tán cây che nắng cho các bạn chơi đùa.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w24_m1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Đơn vị đo độ dài \"cm\" đọc là gì?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w24_m1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Dùng trên thước kẻ học sinh để đo độ dài.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w24_en1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "\"sun\" nghĩa là gì?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w24_en1",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "sun",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w24_en1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Tỏa ánh nắng vàng mỗi buổi sáng.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w25_vn1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Điền âm đúng: \"...on cò\". Phân biệt c / k Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w25_vn1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Chữ \"k\" chỉ đứng trước e, ê, i.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w25_m1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "14 + 3 = ?. Phép cộng dạng 14 + 3 Bé tính rồi bấm số kết quả nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w25_m1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Cộng 4 + 3 = 7, giữ nguyên 1 chục.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w25_en1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Ở bên hồ (Unit 12), \"lake\" nghĩa là gì?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w25_en1",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "lake",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w25_en1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Nơi có mặt nước phẳng lặng.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w26_vn1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Khi nói thật thà, mọi người sẽ cảm thấy thế nào?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w26_vn1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Nhớ bài học từ chú bé chăn cừu nhé!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w26_m1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "17 - 3 = ?. Phép trừ dạng 17 - 3 Bé tính rồi bấm số kết quả nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w26_m1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Lấy 7 - 3 = 4, giữ nguyên 1 chục.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w26_en1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Nối từ vựng Unit 12:. Bé nối hai cột cho đúng cặp nhé!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w26_en1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "leaf xanh trên cây, lemon chua chua!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w27_vn1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Trước \"a\" dùng \"c\".",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w27_m1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "25 + 14 = ?. Ôn tập giữa kỳ 2 Bé tính rồi bấm số kết quả nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w27_m1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Đơn vị: 5 + 4 = 9. Chục: 2 + 1 = 3.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w27_en1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Review 3: \"I see a monkey.\" nghĩa là gì?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w27_en1",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "I see a monkey",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w27_en1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "see = nhìn thấy, monkey = con khỉ.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w28_vn1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Tiếng nào có vần giống tiếng \"biển\"?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w28_vn1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Đều có vần \"iên\" nhé!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w28_m1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Kim dài chỉ số 12, kim ngắn chỉ số 7 là mấy giờ?. Xem giờ đúng trên đồng hồ Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w28_m1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Kim ngắn chỉ giờ, kim dài ở số 12 là giờ đúng.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w28_en1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Ở căng-tin (Unit 13), \"bananas\" nghĩa là gì?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w28_en1",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "bananas",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w28_en1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Món khoái khẩu của chú khỉ!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w29_vn1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Xếp thành câu kể cuối tuần:. Bé xếp các thẻ chữ theo đúng thứ tự nha!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w29_m1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Một tuần lễ có mấy ngày?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w29_m1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Từ thứ Hai đến Chủ nhật nhé!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w29_en1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "\"noodles\" nghĩa là món gì?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w29_en1",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "noodles",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w29_en1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Món ăn có sợi dài trong bát nước nóng!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w30_vn1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Khi đèn giao thông chuyển màu ĐỎ, mọi người cần làm gì?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w30_vn1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Đèn đỏ báo hiệu dừng lại để đảm bảo an toàn.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w30_m1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Hôm nay là thứ Năm, vậy ngày mai là thứ mấy?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w30_m1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Đếm tiếp sau thứ Năm nhé!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w30_en1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Ở tiệm đồ chơi (Unit 14), \"teddy bear\" là gì?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w30_en1",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "teddy bear",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w30_en1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Bạn đồ chơi mềm mại bé hay ôm ngủ.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w31_vn1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Hành động nào giúp bảo vệ môi trường xanh - sạch - đẹp?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w31_vn1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Chọn việc làm giữ sân trường luôn sạch sẽ.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w31_m1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Lan có 10 cái kẹo, cho em 4 cái. Lan còn lại mấy cái kẹo?. Giải toán có lời văn Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w31_m1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "\"cho em\" nghĩa là làm phép trừ: 10 - 4.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w31_en1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "\"turtle\" nghĩa là con vật nào?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w31_en1",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "turtle",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w31_en1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Bạn nhỏ mang chiếc mai cứng trên lưng.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w32_vn1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Từ nào viết hoa đúng tên riêng Việt Nam?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w32_vn1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Cả hai tiếng trong tên địa danh đều viết hoa chữ cái đầu.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w32_m1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Số lớn nhất trong dãy 45, 72, 68, 59 là:. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w32_m1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Số có hàng chục lớn nhất (7) là lớn nhất.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w32_en1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Ở sân bóng (Unit 15), \"football\" nghĩa là gì?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w32_en1",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "football",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w32_en1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Môn thể thao đá quả bóng vào khung thành!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w33_m1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "48 - 25 = ?. Ôn tập cộng trừ đến 100 Bé tính rồi bấm số kết quả nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w33_m1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Đơn vị: 8 - 5 = 3. Chục: 4 - 2 = 2.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w33_en1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Ở nhà (Unit 16), \"window\" nghĩa là gì?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w33_en1",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "window",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w33_en1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Mở ra để đón gió biển mát lành vào phòng!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w34_vn1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Dấu chấm (.) dùng ở cuối loại câu nào?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w34_vn1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Ví dụ: \"Hôm nay trời nắng đẹp.\"",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w34_m1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Một quyển vở dài khoảng 20 đơn vị gì?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w34_m1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Dùng đơn vị đo độ dài trên thước kẻ nhé!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w34_en1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Review 4 — Nối từ tiếng Anh cuối năm:. Bé nối hai cột cho đúng cặp nhé!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w34_en1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Nhớ các bài Unit 13–16 vừa học nha!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w35_vn1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Xếp câu chúc mừng hoàn thành lớp 1:. Bé xếp các thẻ chữ theo đúng thứ tự nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w35_vn1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Bắt đầu với \"Bé\" và kết thúc bằng \"lớp 1.\"",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w35_m1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "30 + 25 = ?. Tổng kết Toán lớp 1 Bé tính rồi bấm số kết quả nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w35_m1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Hàng chục 3 + 2 = 5; hàng đơn vị 0 + 5 = 5.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w35_en1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Muốn nói \"Hẹn gặp lại!\" bằng tiếng Anh, bé nói:. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w35_en1",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "Goodbye! See you again!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w35_en1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Lời chào tạm biệt khi kết thúc buổi học.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w01_en2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Từ \"bike\" (Unit 1) nghĩa là gì?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w01_en2",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "bike",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w01_en2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Phương tiện có 2 bánh bé tự đạp để đi chơi.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w02_en2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Nối từ vựng Unit 1 với nghĩa đúng:. Bé nối hai cột cho đúng cặp nhé!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w02_en2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Cả 4 từ đều bắt đầu bằng chữ B!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w03_m2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Có 3 chấm xanh và 3 chấm vàng. Hai nhóm thế nào?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w03_m2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Hai nhóm cùng có đúng 3 chấm tròn.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w04_en2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "\"car\" trong Unit 2 là gì?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w04_en2",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "car",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w04_en2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Chiếc xe có 4 bánh chạy trên đường.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w05_vn2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Từ nào viết đúng chính tả?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w05_en2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "\"bag\" nghĩa là đồ vật nào?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w05_en2",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "bag",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w05_en2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Bé đựng sách vở bên trong khi đến trường.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w07_m2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Xếp 4 que tính dài bằng nhau khép kín thành hình nào?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w07_m2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Hình có 4 cạnh dài bằng nhau và 4 góc vuông.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w07_en2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "\"dog\" nghĩa là con vật nào?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w07_en2",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "dog",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w07_en2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Bạn nhỏ hay sủa gâu gâu và giữ nhà.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w08_vn2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Ghép thành cụm từ \"bác gấu đen\":. Bé xếp các thẻ chữ theo đúng thứ tự nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w08_vn2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Bắt đầu với tiếng \"bác\" nhé!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w08_en2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "\"desk\" là đồ vật nào trong lớp?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w08_en2",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "desk",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w08_en2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Nơi bé đặt sách vở lên ngồi viết bài.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w09_m2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "6 + 2 = ?. Bé tính rồi bấm số kết quả nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w09_m2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Đếm thêm 2 bước từ 6: 7, 8.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w09_en2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "\"chips\" nghĩa là món ăn nào?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w09_en2",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "chips",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w09_en2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Món giòn màu vàng ăn kèm tương cà.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w10_m2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "7 - 2 = ?. Bé tính rồi bấm số kết quả nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w10_m2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Từ 7 đếm lùi 2 bước: 6, 5.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w10_en2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Nối từ vựng Unit 5 với nghĩa đúng:. Bé nối hai cột cho đúng cặp nhé!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w10_en2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Đều là món ăn ngon trong cửa hàng Unit 5!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w11_vn2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Tiếng nào chứa vần \"am\"?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w11_vn2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Chữ \"a\" không dấu phụ đi với \"m\".",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w11_m2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "9 - 5 = ?. Bé tính rồi bấm số kết quả nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w11_m2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Đếm số chấm tròn còn lại trên hình nhé.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w11_en2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "\"bell\" (Unit 6) nghĩa là gì?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w11_en2",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "bell",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w11_en2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Kêu \"reng reng\" báo giờ vào lớp!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w12_vn1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Tiếng nào chứa vần \"ôm\"?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w12_vn2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Tiếng nào chứa vần \"em\"?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w12_vn2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Chữ \"e\" thường đi với chữ \"m\".",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w12_m2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "5 + 3 = ?. Bé tính rồi bấm số kết quả nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w12_m2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Từ 5 đếm thêm 3 bước: 6, 7, 8.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w12_en2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "\"pen\" nghĩa là gì?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w12_en2",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "pen",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w12_en2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Đồ dùng viết bài bắt đầu bằng chữ P.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w13_vn2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Tiếng nào chứa vần \"ưc\"?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w13_vn2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Chữ \"ư\" có móc đi với chữ \"c\".",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w13_m2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Hộp sữa tươi hình chữ nhật dài có dạng khối gì?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w13_m2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Các mặt của hộp là hình chữ nhật.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w13_en2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "\"goat\" nghĩa là con vật nào?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w13_en2",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "goat",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w13_en2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Bạn nhỏ có cặp sừng cong, thích ăn lá cây.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w14_vn2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Tiếng nào chứa vần \"ot\"?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w14_vn2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Chữ \"o\" tròn đi với \"t\".",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w14_m2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Đa số các bạn nhỏ cầm bút viết bằng tay nào?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w14_m2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Bé giơ tay cầm bút lên xem là bên nào nhé.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w14_en2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "\"gate\" nghĩa là gì?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w14_en2",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "gate",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w14_en2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Bé mở ra khi bước vào khu vườn nhà.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w15_vn2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Tiếng nào chứa vần \"êp\"?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w15_vn2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Chữ \"ê\" đội mũ đi cùng chữ \"p\".",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w15_m2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "6 + 4 - 2 = ?. Bé tính rồi bấm số kết quả nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w15_m2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "6 + 4 = 10, rồi lấy 10 - 2 nhé.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w15_en2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "\"head\" là bộ phận nào trên cơ thể?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w15_en2",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "head",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w15_en2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Nơi bé đội chiếc mũ xinh.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w16_vn2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Tiếng nào chứa vần \"ăng\"?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w16_vn2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Chữ \"ă\" có dấu trăng đi cùng \"ng\".",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w16_m2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Số nào nằm giữa 6 và 8?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w16_m2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Đếm lần lượt: 6, ..., 8.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w16_en2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "\"hand\" nghĩa là gì?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w16_en2",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "hand",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w16_en2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Bé giơ lên vẫy chào bạn bè!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w17_vn2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Tiếng nào chứa vần \"inh\"?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w17_vn2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Vần \"inh\" có chữ i + n + h.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w17_m2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Ôn tập HK1 — Nối phép tính với kết quả:. Bé nối hai cột cho đúng cặp nhé!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w17_m2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Mọi số trừ 0 vẫn bằng chính nó nhé!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w17_en2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Review 2 — Nối từ Units 5–8:. Bé nối hai cột cho đúng cặp nhé!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w17_en2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Nhớ các bài Unit 5, 6, 7, 8 nha!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w18_vn2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Đọc câu \"Mặt trời mọc sáng rực.\", điều gì đang sáng rực?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w18_vn2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Tìm sự vật đứng ở đầu câu.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w18_m2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "10 - 3 + 2 = ?. Bé tính rồi bấm số kết quả nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w18_m2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "10 - 3 = 7, sau đó 7 + 2 nhé.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w18_en2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Khi muốn chào bạn \"Xin chào!\", bé nói:. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w18_en2",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "Hello!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w18_en2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Lời chào vui vẻ khi gặp nhau buổi sáng.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w19_vn2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Điền chữ đúng vào chỗ trống: \"...ỉ ngơi\". Quy tắc ng / ngh Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w19_vn2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Trước chữ \"i\" ta viết \"ngh\" nhé!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w19_m2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Điền dấu thích hợp: 12 ... 15. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w19_m2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Cùng 1 chục, so sánh 2 với 5.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w19_en2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "\"pot\" (Unit 9) nghĩa là gì?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w19_en2",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "pot",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w19_en2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Mẹ dùng để nấu canh ngon trong bếp.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w20_vn2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Ghép thành cụm từ \"bàn tay khéo\":. Bé xếp các thẻ chữ theo đúng thứ tự nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w20_vn2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Bắt đầu với tiếng \"bàn\" nhé!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w20_m2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Số 30 gồm mấy chục?. Bé tính rồi bấm số kết quả nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w20_m2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "30 = 10 + 10 + 10.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w20_en2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "\"mop\" nghĩa là đồ vật nào?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w20_en2",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "mop",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w20_en2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Dụng cụ giúp lau sàn nhà sạch bóng.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w21_vn2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Xếp thành câu \"Con yêu mẹ.\":. Bé xếp các thẻ chữ theo đúng thứ tự nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w21_vn2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Chữ viết hoa \"Con\" đứng đầu câu!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w21_m2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Số liền sau của 49 là số mấy?. Bé tính rồi bấm số kết quả nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w21_m2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Đếm tiếp sau 49: 48, 49, ...",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w21_en2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "\"mouse\" là con vật nào?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w21_en2",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "mouse",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w21_en2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Bạn nhỏ xíu kêu chít chít.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w22_vn2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Nối tiếng để tạo từ về trường học:. Bé nối hai cột cho đúng cặp nhé!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w22_vn2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Ghép hai tiếng lại cho thật quen tai nhé!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w22_m2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "So sánh hai số: 74 ... 68. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w22_m2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "7 chục lớn hơn 6 chục.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w22_en2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Nối từ vựng Unit 10:. Bé nối hai cột cho đúng cặp nhé!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w22_en2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Tất cả đều bắt đầu bằng chữ M!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w23_vn2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Điền âm đúng: \"ngôi ...ao\". Phân biệt s / x Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w23_vn2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Ngôi sao lấp lánh trên trời viết bằng \"s\".",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w23_m2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Đồ vật nào dài hơn?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w23_m2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "So sánh chiều dài ngoài đời thực.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w23_en2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "\"truck\" nghĩa là xe gì?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w23_en2",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "truck",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w23_en2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Chiếc xe to chở hàng hoá nặng.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w24_vn2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Từ nào chỉ cây cối ở sân trường?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w24_vn2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Tìm sự vật có lá và toả bóng mát.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w24_m2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Một dải giấy đặt từ vạch 0 đến vạch 8 trên thước cm. Dải giấy dài mấy cm?. Bé tính rồi bấm số kết quả nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w24_m2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Từ vạch 0 đến vạch số mấy thì dài bấy nhiêu cm.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w24_en2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "\"running\" (Unit 11) nghĩa là đang làm gì?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w24_en2",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "running",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w24_en2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Hoạt động nhanh chân khi chạy đua trên sân!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w25_vn2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Điền âm đúng: \"...ế đá\". Phân biệt g / gh Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w25_vn2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Trước \"ê\" ta viết \"gh\" nhé!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w25_m2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "25 + 14 = ?. Phép cộng dạng 25 + 14 Bé tính rồi bấm số kết quả nha!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w25_en2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "\"leaf\" (Unit 12) nghĩa là gì?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w25_en2",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "leaf",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w25_en2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Màu xanh mọc trên cành cây.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w26_vn2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Xếp thành câu \"Bé nói thật thà.\":. Bé xếp các thẻ chữ theo đúng thứ tự nha!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w26_m2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "48 - 25 = ?. Phép trừ dạng 48 - 25 Bé tính rồi bấm số kết quả nha!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w26_en2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "\"lemon\" nghĩa là quả gì?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w26_en2",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "lemon",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w26_en2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Quả có vị chua, dùng pha nước uống mát.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w27_vn2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Ôn tập giữa kỳ 2 — Nối thành từ đúng:. Bé nối hai cột cho đúng cặp nhé!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w27_vn2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Đọc nối từng cặp từ trái sang phải.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w27_m2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "30 + 20 = ?. Bé tính rồi bấm số kết quả nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w27_m2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "3 chục + 2 chục = 5 chục.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w27_en2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Review 3 — Nối từ Units 9–12:. Bé nối hai cột cho đúng cặp nhé!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w27_en2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Nhớ các bài Unit 9, 10, 11, 12 nhé!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w28_vn2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Từ nào chỉ màu sắc tươi sáng?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w28_vn2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Màu của nắng và bông hoa hướng dương.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w28_m2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Kim dài chỉ số 12, kim ngắn chỉ số 9 là mấy giờ?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w28_m2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Nhìn kim ngắn chỉ số 9 là 9 giờ.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w28_en2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "\"nuts\" (Unit 13) nghĩa là gì?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w28_en2",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "nuts",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w28_en2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Món ăn nhỏ giòn như hạt lạc, hạt điều.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w29_vn2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Điền âm đúng: \"con ...âu\". Phân biệt ch / tr Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w29_vn2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Con vật kéo cày trên đồng ruộng viết bằng \"tr\".",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w29_m2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Hôm qua là thứ Hai, vậy hôm nay là thứ mấy?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w29_m2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Đếm tiếp sau thứ Hai nhé!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w29_en2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Nối món ăn Unit 13:. Bé nối hai cột cho đúng cặp nhé!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w29_en2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Tất cả đều là đồ ăn thơm ngon!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w30_vn2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Khi qua đường ở ngã tư, bé cần đi ở đâu?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w30_vn2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Có các vạch trắng song song cho người đi bộ.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w30_m2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Bé vào học lúc kim ngắn chỉ 8, kim dài chỉ 12. Đó là mấy giờ?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w30_m2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Kim ngắn chỉ số 8 đấy bé.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w30_en2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "\"tiger\" (Unit 14) là con vật nào?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w30_en2",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "tiger",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w30_en2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Bạn lớn có bộ lông vằn cam đen.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w31_vn2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Xếp thành câu \"Em yêu cây xanh.\":. Bé xếp các thẻ chữ theo đúng thứ tự nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w31_vn2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Chữ viết hoa \"Em\" đứng đầu câu!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w31_m2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "An có 7 bông hoa, mẹ cho thêm 2 bông nữa. An có tất cả mấy bông hoa?. Bé tính rồi bấm số kết quả nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w31_m2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Lấy 7 cộng thêm 2 nhé!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w31_en2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "\"top\" (Unit 14) là đồ chơi nào?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w31_en2",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "top",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w31_en2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Đồ chơi xoay tít vòng tròn trên mặt bàn.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w32_vn2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Từ nào nói về quê hương tươi đẹp?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w32_vn2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Khung cảnh rộng mênh mông xanh mướt hoặc vàng óng.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w32_m2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Số bé nhất trong dãy 34, 29, 51, 40 là:. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w32_m2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Số có hàng chục bé nhất (2) là bé nhất.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w32_en2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "\"father\" (Unit 15) là ai trong gia đình?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w32_en2",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "father",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w32_en2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Người đàn ông thương yêu và dắt bé đi đá bóng.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w33_vn1",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Cuối câu hỏi \"Biển có đẹp không...\" ta dùng dấu gì?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w33_vn1",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Câu có từ \"không\" dùng để hỏi người khác.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w33_vn2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Xếp thành câu \"Biển xanh thật đẹp.\":. Bé xếp các thẻ chữ theo đúng thứ tự nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w33_vn2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Chữ viết hoa \"Biển\" đứng đầu câu!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w33_m2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "24 + 13 = ?. Bé tính rồi bấm số kết quả nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w33_m2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Đơn vị: 4 + 3 = 7. Chục: 2 + 1 = 3.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w33_en2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "\"water\" (Unit 16) nghĩa là gì?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w33_en2",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "water",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w33_en2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Bé uống mỗi ngày để cơ thể khoẻ mạnh.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w34_vn2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Nối câu với dấu câu đúng ở cuối:. Bé nối hai cột cho đúng cặp nhé!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w34_vn2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Câu hỏi dùng (?), câu kể dùng (.) nhé!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w34_m2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "35 - 12 = ?. Bé tính rồi bấm số kết quả nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w34_m2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Đơn vị: 5 - 2 = 3. Chục: 3 - 1 = 2.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w34_en2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Review 4: \"Look at the teddy bear.\" nghĩa là:. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "speak_k1_w34_en2",
-      "category": "speak_sample",
-      "lang": "en-US",
-      "text": "Look at the teddy bear",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w34_en2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "teddy bear = chú gấu bông.",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w35_vn2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Cả năm lớp 1 bé đã học thêm được những kỹ năng nào?. Bé chọn đáp án đúng nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w35_vn2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Nhớ lại hành trình từ Tuần 1 đến Tuần 35 nhé!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w35_m2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "50 + 50 = ?. Bé tính rồi bấm số kết quả nha!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w35_m2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "5 chục cộng 5 chục bằng 10 chục (một trăm)!",
-      "file": ""
-    },
-    {
-      "id": "q_k1_w35_en2",
-      "category": "question",
-      "lang": "vi-VN",
-      "text": "Nối lời giao tiếp tiếng Anh cuối năm:. Bé nối hai cột cho đúng cặp nhé!",
-      "file": ""
-    },
-    {
-      "id": "hint_k1_w35_en2",
-      "category": "hint",
-      "lang": "vi-VN",
-      "text": "Nối những lời chào bé hay dùng nhất mỗi ngày!",
       "file": ""
     }
   ]

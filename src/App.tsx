@@ -27,7 +27,9 @@ import {
   saveActiveProfileId,
   saveProfiles,
 } from './utils/storage';
-import { stopNarration } from './utils/narrator';
+import { onMuteChange } from './utils/audio';
+import { initBgmAutoStart, setBgmDucking, syncBgmWithMute } from './utils/bgm';
+import { stopNarration, subscribeNarrator } from './utils/narrator';
 
 export default function App() {
   const [profiles, setProfiles] = useState<ChildProfile[]>(() => loadProfiles());
@@ -52,6 +54,18 @@ export default function App() {
   useEffect(() => {
     saveActiveProfileId(activeId);
   }, [activeId]);
+
+  useEffect(() => {
+    initBgmAutoStart();
+    const unsubMute = onMuteChange(() => syncBgmWithMute());
+    const unsubNarrator = subscribeNarrator((snap) => {
+      setBgmDucking(snap.isSpeaking || snap.isLoading);
+    });
+    return () => {
+      unsubMute();
+      unsubNarrator();
+    };
+  }, []);
 
   const startDailySession = () => {
     const count = PACE_META[activeProfile.pace].questionCount;
