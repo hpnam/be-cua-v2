@@ -1,0 +1,6 @@
+{
+  "name": "Vườn Tri Thức - Ôn Bài Mỗi Ngày",
+  "description": "Webgame học tập cá nhân hoá theo bộ sách Kết nối tri thức với cuộc sống (Tiếng Việt, Toán, Tiếng Anh) với lộ trình 35 tuần xuyên suốt cả năm học cho từng bé.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
